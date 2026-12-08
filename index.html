@@ -29,7 +29,7 @@
     svg { flex-shrink: 0; }
     img { display: block; max-width: 100%; }
 
-    /* NAVBAR IDÊNTICA À IMAGEM */
+    /* NAVBAR */
     header {
       background: #FFFFFF;
       border-bottom: 1px solid var(--border);
@@ -111,7 +111,6 @@
       border: 1px solid var(--border);
     }
 
-    /* Menu Mobile Drawer */
     .mobile-menu {
       display: none;
       background: #fff;
@@ -135,7 +134,7 @@
     }
     .mobile-menu a:hover, .mobile-menu button:hover { background: #EFF6FF; color: var(--blue-royal); }
 
-    /* HERO FIEL À IMAGEM (DESKTOP PANORÂMICO COM DEGRADÊ BRANCO À ESQUERDA; MOBILE TRAVADO SEM SOBREPOSIÇÃO) */
+    /* HERO */
     .hero {
       position: relative;
       background: #FFFFFF;
@@ -164,7 +163,6 @@
       background: linear-gradient(90deg, #FFFFFF 0%, rgba(255,255,255,0.92) 18%, rgba(255,255,255,0.28) 48%, rgba(255,255,255,0) 75%);
       z-index: 2;
     }
-    /* Faixa azul e amarela no canto superior direito da imagem */
     .hero-corner-ribbon {
       position: absolute;
       top: 0;
@@ -209,7 +207,6 @@
     }
     .hero p strong { color: var(--blue-royal); }
 
-    /* BARRA DE BUSCA IGUAL À IMAGEM */
     .search-bar {
       background: #FFFFFF;
       border-radius: 14px;
@@ -250,7 +247,7 @@
     }
     .btn-search:hover { background: #003580; }
 
-    /* FILTROS DE BUSCA COMPLETOS (ALUGUEL, VENDA, CASAS, APTS, QUITINETES, MOBÍLIA, BAIRRO) */
+    /* FILTROS */
     .filters-section {
       max-width: 1260px;
       margin: 24px auto 0;
@@ -360,7 +357,6 @@
     }
     .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 
-    /* FOTO TRAVADA — SELOS APENAS NA BORDA SUPERIOR, ZERO TEXTO SOBRE O CENTRO */
     .card-thumb {
       width: 100%;
       height: 195px;
@@ -369,11 +365,7 @@
       background: #E2E8F0;
       flex-shrink: 0;
     }
-    .card-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+    .card-thumb img { width: 100%; height: 100%; object-fit: cover; }
     .card-badges {
       position: absolute;
       top: 10px;
@@ -415,32 +407,15 @@
     .btn-fav.liked { color: #EF4444; }
 
     .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
-    .card-subtags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 8px;
-    }
-    .subtag {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 999px;
-    }
+    .card-subtags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+    .subtag { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
     .subtag-venda { background: #DBEAFE; color: #1E40AF; }
     .subtag-aluguel { background: #FEF3C7; color: #92400E; }
     .subtag-mob { background: #ECFDF5; color: #065F46; }
     .subtag-sem { background: #F1F5F9; color: #475569; }
 
     .card-title { font-size: 17px; font-weight: 800; color: var(--blue-navy); margin-bottom: 4px; }
-    .card-loc {
-      font-size: 13px;
-      color: var(--muted);
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      margin-bottom: 8px;
-    }
+    .card-loc { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 4px; margin-bottom: 8px; }
     .card-price { font-size: 20px; font-weight: 900; color: var(--blue-royal); margin-bottom: 12px; }
     .card-specs {
       display: flex;
@@ -464,7 +439,7 @@
     }
     .btn-contract-sm:hover { background: var(--blue-royal); color: #fff; }
 
-    /* PAINEL ADMIN PROTEGIDO POR SENHA */
+    /* PAINEL ADMIN */
     .admin-panel { display: none; max-width: 1260px; margin: 28px auto 70px; padding: 0 24px; }
     .admin-panel.active { display: block; }
     .admin-topbar {
@@ -501,7 +476,7 @@
     .progress-bar { height: 10px; background: #E2E8F0; border-radius: 999px; overflow: hidden; margin: 12px 0; }
     .progress-fill { height: 100%; width: 0%; background: var(--success); transition: width 0.35s ease; }
 
-    /* CHATBOT IGUAL AO MOCKUP (ABERTO NO DESKTOP, RECOLHIDO NO CELULAR) */
+    /* CHATBOT AVANÇADO COM FLUXO GUIADO E TRANSBORDO PARA CONSULTOR */
     .chat-fab {
       position: fixed;
       bottom: 20px;
@@ -521,8 +496,8 @@
       position: fixed;
       bottom: 88px;
       right: 20px;
-      width: 335px;
-      max-width: calc(100vw - 32px);
+      width: 365px;
+      max-width: calc(100vw - 28px);
       background: #fff;
       border-radius: 20px;
       box-shadow: 0 22px 55px rgba(15, 23, 42, 0.25);
@@ -553,48 +528,95 @@
       flex-shrink: 0;
     }
     .chat-body {
-      padding: 13px;
+      padding: 14px;
       background: #F8FAFC;
-      max-height: 320px;
+      height: 350px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
-    .chat-rec-card {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 10px;
-      box-shadow: var(--shadow-sm);
+    .msg { max-width: 90%; padding: 10px 13px; border-radius: 14px; font-size: 13px; line-height: 1.45; }
+    .msg.user { background: var(--blue-royal); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; font-weight: 600; }
+    .msg.bot { background: #fff; border: 1px solid var(--border); align-self: flex-start; border-bottom-left-radius: 4px; color: #1E293B; box-shadow: 0 2px 6px rgba(15,23,42,0.03); }
+    .msg.bot ul { margin: 8px 0 4px 16px; }
+    .msg.bot li { margin-bottom: 4px; }
+
+    /* Botões interativos dentro do chat */
+    .chat-options-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+      margin-top: 4px;
+      align-self: stretch;
     }
-    .chat-rec-photo {
-      width: 100%;
-      height: 92px;
-      border-radius: 10px;
-      overflow: hidden;
-      margin-bottom: 8px;
-      background: #E2E8F0;
+    .chat-options-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 4px;
+      align-self: stretch;
     }
-    .chat-rec-photo img { width: 100%; height: 100%; object-fit: cover; }
-    .btn-visit-full {
-      width: 100%;
-      background: var(--blue-royal);
-      color: #fff;
-      padding: 9px;
-      border-radius: 999px;
+    .chat-opt-btn {
+      background: #FFFFFF;
+      border: 1.5px solid #BFDBFE;
+      color: var(--blue-royal);
+      padding: 9px 12px;
+      border-radius: 12px;
+      font-size: 12.5px;
       font-weight: 700;
-      font-size: 13px;
       display: inline-flex;
       align-items: center;
-      justify-content: center;
       gap: 7px;
-      margin-top: 8px;
+      text-align: left;
+      box-shadow: 0 2px 6px rgba(0,71,171,0.05);
     }
-    .btn-visit-full:hover { background: #003580; }
-    .msg { max-width: 86%; padding: 9px 12px; border-radius: 14px; font-size: 13px; }
-    .msg.user { background: var(--blue-royal); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
-    .msg.bot { background: #fff; border: 1px solid var(--border); align-self: flex-start; border-bottom-left-radius: 4px; }
+    .chat-opt-btn:hover { background: #EFF6FF; border-color: var(--blue-royal); }
+    .chat-opt-btn.primary {
+      background: var(--blue-royal);
+      color: #fff;
+      border-color: var(--blue-royal);
+      justify-content: center;
+    }
+    .chat-opt-btn.primary:hover { background: #003580; }
+    .chat-opt-btn.gold {
+      background: var(--gold);
+      color: #0B2545;
+      border-color: var(--gold);
+      justify-content: center;
+    }
+    .chat-opt-btn.whatsapp {
+      background: #16A34A;
+      color: #fff;
+      border-color: #16A34A;
+      justify-content: center;
+    }
+    .chat-opt-btn.subtle {
+      background: #F1F5F9;
+      border-color: #E2E8F0;
+      color: #475569;
+      justify-content: center;
+      font-size: 11.5px;
+    }
+
+    .chat-handoff-box {
+      background: #fff;
+      border: 1.5px solid #93C5FD;
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .chat-handoff-box input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      font-size: 12.5px;
+      outline: none;
+    }
+
     .chat-footer {
       padding: 9px 12px;
       background: #fff;
@@ -660,7 +682,7 @@
 </head>
 <body>
 
-  <!-- NAVBAR LIMPA E IDÊNTICA AO MOCKUP -->
+  <!-- NAVBAR -->
   <header>
     <div class="nav-container">
       <a href="#" class="logo-wrap" onclick="switchView('site')">
@@ -725,7 +747,6 @@
   <!-- SITE PÚBLICO -->
   <main id="siteView">
     <section class="hero">
-      <!-- Fundo direito no Desktop exatamente igual ao mockup -->
       <div class="hero-desktop-bg">
         <img src="https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?auto=format&fit=crop&w=1400&q=80" alt="Casa contemporânea ao pôr do sol" />
       </div>
@@ -735,7 +756,6 @@
       </svg>
 
       <div class="hero-inner">
-        <!-- Foto limpa no topo do celular (sem texto por cima!) -->
         <div class="hero-mobile-photo">
           <img src="https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?auto=format&fit=crop&w=1000&q=80" alt="Casa contemporânea" />
         </div>
@@ -754,7 +774,7 @@
       </div>
     </section>
 
-    <!-- FILTROS AVANÇADOS (VENDA, ALUGUEL, TIPO, MOBÍLIA, BAIRRO) -->
+    <!-- FILTROS -->
     <section class="filters-section" id="catalogo">
       <div class="filters-card">
         <div class="purpose-row">
@@ -817,7 +837,7 @@
     </section>
   </main>
 
-  <!-- PAINEL ADMINISTRATIVO (ACESSO POR SENHA) -->
+  <!-- PAINEL ADMIN (SENHA: mossoro2026) -->
   <section class="admin-panel" id="adminView">
     <div class="admin-topbar">
       <div>
@@ -913,7 +933,7 @@
     </div>
   </section>
 
-  <!-- MODAL SENHA DO PAINEL ADMIN -->
+  <!-- MODAL SENHA ADMIN -->
   <div class="modal-backdrop" id="adminAuthModal">
     <div class="modal" style="max-width:410px;">
       <button class="modal-close" onclick="closeModal('adminAuthModal')">×</button>
@@ -947,7 +967,7 @@
     </div>
   </div>
 
-  <!-- MODAL LOGIN / CADASTRO CLIENTE -->
+  <!-- MODAL LOGIN / CADASTRO -->
   <div class="modal-backdrop" id="loginModal">
     <div class="modal">
       <button class="modal-close" onclick="closeModal('loginModal')">×</button>
@@ -985,7 +1005,7 @@
     </div>
   </div>
 
-  <!-- MODAL CONTRATO DIGITAL (VENDA OU ALUGUEL) -->
+  <!-- MODAL CONTRATO DIGITAL -->
   <div class="modal-backdrop" id="contractModal">
     <div class="modal" style="max-width:600px;">
       <button class="modal-close" onclick="closeModal('contractModal')">×</button>
@@ -1041,7 +1061,7 @@
     </div>
   </div>
 
-  <!-- CHATBOT FIEL AO MOCKUP -->
+  <!-- CHATBOT INTERATIVO GUIADO -->
   <button class="chat-fab" onclick="toggleChat()" aria-label="Abrir Assistente Virtual">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01"/><path d="M12 10h.01"/><path d="M16 10h.01"/></svg>
   </button>
@@ -1052,35 +1072,24 @@
         <div class="chat-bot-avatar">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="8" width="18" height="12" rx="4"/><path d="M12 2v6"/><circle cx="12" cy="2" r="1"/><path d="M9 14h.01"/><path d="M15 14h.01"/></svg>
         </div>
-        <div style="font-size:13px; font-weight:700; line-height:1.25;">
-          Olá! Eu sou o seu assistente virtual da Mossoró Imóveis!
+        <div style="line-height:1.2;">
+          <div style="font-size:13.5px; font-weight:800;">Atendimento Mossoró Imóveis</div>
+          <div style="font-size:11px; opacity:0.9;">Assistente Virtual • Online agora</div>
         </div>
       </div>
-      <button onclick="toggleChat(false)" style="color:#fff; font-size:20px; font-weight:700;">×</button>
+      <div style="display:flex; align-items:center; gap:6px;">
+        <button onclick="resetChat()" title="Reiniciar conversa" style="color:#fff; padding:4px; opacity:0.85;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        </button>
+        <button onclick="toggleChat(false)" style="color:#fff; font-size:20px; font-weight:700;">×</button>
+      </div>
     </div>
 
-    <div class="chat-body" id="chatBody">
-      <div style="font-size:13px; color:#334155; font-weight:600;">Encontrei uma ótima opção para você:</div>
-      <div class="chat-rec-card">
-        <div class="chat-rec-photo">
-          <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=600&q=80" alt="Casa de Alto Padrão" />
-        </div>
-        <div style="font-size:14px; font-weight:800; color:var(--blue-navy);">Casa de Alto Padrão</div>
-        <div style="font-size:12px; color:var(--muted);">Nova Betânia - Mossoró/RN</div>
-        <div style="font-size:15px; font-weight:900; color:var(--blue-royal); margin-top:2px;">R$ 850.000,00</div>
-        <button class="btn-visit-full" onclick="sendChat('Agendar visita para Casa de Alto Padrão')">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-          Agendar Visita
-        </button>
-      </div>
-    </div>
+    <div class="chat-body" id="chatBody"></div>
 
     <div class="chat-footer">
-      <input type="text" id="chatInput" placeholder="Digite sua pergunta..." onkeypress="if(event.key==='Enter') sendChat()" />
-      <button class="icon-btn-mic" style="width:32px;height:32px;" title="Simulação" onclick="sendChat('Quero alugar quitinete mobiliada')">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
-      </button>
-      <button class="btn-send-circle" onclick="sendChat()">
+      <input type="text" id="chatInput" placeholder="Digite aqui ou escolha uma opção..." onkeypress="if(event.key==='Enter') handleTypedChat()" />
+      <button class="btn-send-circle" onclick="handleTypedChat()" aria-label="Enviar">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
       </button>
     </div>
@@ -1109,6 +1118,7 @@
     let currentPurpose = "Todos";
     let isAdminUnlocked = false;
     let selectedProperty = properties[0];
+    let lastChatTopic = "Atendimento Geral";
 
     function renderProperties(list) {
       const grid = document.getElementById("propertyGrid");
@@ -1205,9 +1215,7 @@
       setPurpose("Todos");
     }
 
-    function toggleMobileMenu() {
-      document.getElementById("mobileMenu").classList.remove("open");
-    }
+    function toggleMobileMenu() { document.getElementById("mobileMenu").classList.remove("open"); }
 
     function switchView(view) {
       document.getElementById("siteView").style.display = view === "admin" ? "none" : "block";
@@ -1216,9 +1224,8 @@
     }
 
     function requestAdminAccess() {
-      if (isAdminUnlocked) {
-        switchView("admin");
-      } else {
+      if (isAdminUnlocked) switchView("admin");
+      else {
         document.getElementById("adminAuthError").style.display = "none";
         document.getElementById("adminAuthModal").classList.add("open");
       }
@@ -1243,12 +1250,10 @@
 
     function openLoginModal() { document.getElementById("loginModal").classList.add("open"); }
     function closeModal(id) { document.getElementById(id).classList.remove("open"); }
-
     function completeLogin(label) {
       document.getElementById("btnClientArea").innerText = label.split(" ")[0] + " (Online)";
       closeModal("loginModal");
     }
-
     function loginByForm() {
       const name = document.getElementById("regName").value || "Cliente";
       completeLogin(name);
@@ -1300,16 +1305,8 @@
       const price = document.getElementById("newPrice").value;
 
       properties.unshift({
-        id: Date.now(),
-        purpose,
-        type,
-        furnished,
-        title,
-        neighborhood: neigh,
-        price,
-        beds: type === "Quitinete" ? 1 : 3,
-        baths: type === "Quitinete" ? 1 : 2,
-        cars: type === "Quitinete" ? 1 : 2,
+        id: Date.now(), purpose, type, furnished, title, neighborhood: neigh, price,
+        beds: type === "Quitinete" ? 1 : 3, baths: type === "Quitinete" ? 1 : 2, cars: type === "Quitinete" ? 1 : 2,
         img: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=900&q=80"
       });
       renderProperties(properties);
@@ -1338,32 +1335,299 @@
       }, 280);
     }
 
+    /* ======================================================
+       MOTOR DO CHATBOT GUIADO (ALUGAR, VENDER, COMPRAR, ANUNCIAR + CONSULTOR)
+       ====================================================== */
     function toggleChat(force) {
       const w = document.getElementById("chatWidget");
       if (typeof force === "boolean") w.classList.toggle("open", force);
       else w.classList.toggle("open");
     }
 
-    function sendChat(preset) {
-      const input = document.getElementById("chatInput");
-      const text = preset || input.value.trim();
-      if (!text) return;
-      if (!preset) input.value = "";
+    function clearPreviousOptions() {
+      document.querySelectorAll("#chatBody .chat-options-grid, #chatBody .chat-options-stack").forEach(el => el.remove());
+    }
+
+    function appendUserMsg(text) {
+      clearPreviousOptions();
       const body = document.getElementById("chatBody");
       body.innerHTML += `<div class="msg user">${text}</div>`;
-      setTimeout(() => {
-        let reply = "Encontrei várias opções compatíveis em Mossoró! Posso filtrar por compra, aluguel, quitinete ou casa mobiliada.";
-        const low = text.toLowerCase();
-        if (low.includes("visita")) reply = "Visita pré-agendada para amanhã às 10h00. O corretor responsável já recebeu o resumo.";
-        if (low.includes("quitinete")) reply = "Temos quitinete mobiliada no Costa e Silva por R$ 1.150/mês e sem mobília no Centro por R$ 790/mês!";
-        if (low.includes("simular")) reply = "Simulação estimada: entrada de 20% e saldo financiado com uso do FGTS.";
-        body.innerHTML += `<div class="msg bot">${reply}</div>`;
-        body.scrollTop = body.scrollHeight;
-      }, 400);
       body.scrollTop = body.scrollHeight;
     }
 
-    /* No desktop abre igual ao mockup; no celular inicia fechado para não cobrir o conteúdo */
+    function appendBotHtml(html) {
+      const body = document.getElementById("chatBody");
+      body.innerHTML += html;
+      body.scrollTop = body.scrollHeight;
+    }
+
+    function resetChat() {
+      const body = document.getElementById("chatBody");
+      lastChatTopic = "Atendimento Inicial";
+      body.innerHTML = `
+        <div class="msg bot">
+          <strong>Seja bem-vindo(a) à Imobiliária Mossoró Imóveis!</strong><br/>
+          Estamos prontos para ajudar com atendimento rápido, seguro e digital.<br/><br/>
+          O que você gostaria de fazer hoje? Escolha uma opção:
+        </div>
+        <div class="chat-options-grid">
+          <button class="chat-opt-btn" onclick="selectFlow('comprar')">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            Comprar
+          </button>
+          <button class="chat-opt-btn" onclick="selectFlow('alugar')">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
+            Alugar
+          </button>
+          <button class="chat-opt-btn" onclick="selectFlow('vender')">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            Vender
+          </button>
+          <button class="chat-opt-btn" onclick="selectFlow('anunciar')">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+            Anunciar
+          </button>
+        </div>
+      `;
+    }
+
+    function selectFlow(flow) {
+      if (flow === "comprar") {
+        lastChatTopic = "Comprar Imóvel";
+        appendUserMsg("Quero Comprar um imóvel");
+        setTimeout(() => {
+          appendBotHtml(`
+            <div class="msg bot">
+              <strong>Como funciona a Compra na Mossoró Imóveis:</strong>
+              <ul>
+                <li><strong>1. Escolha:</strong> Filtre casas, apartamentos ou studios no site;</li>
+                <li><strong>2. Visita e Crédito:</strong> Agendamos a visita e simulamos financiamento ou FGTS;</li>
+                <li><strong>3. Fechamento Digital:</strong> Proposta formal, conferência de matrícula e <strong>Contrato de Compra e Venda com Assinatura Online</strong>.</li>
+              </ul>
+              Qual etapa você quer acessar agora?
+            </div>
+            <div class="chat-options-stack">
+              <button class="chat-opt-btn" onclick="chatSubAction('ver_venda')">Ver imóveis à venda na tela agora</button>
+              <button class="chat-opt-btn" onclick="chatSubAction('financiamento')">Como funciona financiamento e FGTS</button>
+              <button class="chat-opt-btn" onclick="chatSubAction('docs_compra')">Documentos necessários para comprar</button>
+              <button class="chat-opt-btn primary" onclick="openConsultantHandoff('Comprar Imóvel')">Falar com Consultor Imobiliário</button>
+              <button class="chat-opt-btn subtle" onclick="resetChat()">Voltar ao menu inicial</button>
+            </div>
+          `);
+        }, 250);
+      } else if (flow === "alugar") {
+        lastChatTopic = "Alugar Imóvel";
+        appendUserMsg("Quero Alugar um imóvel");
+        setTimeout(() => {
+          appendBotHtml(`
+            <div class="msg bot">
+              <strong>Procedimento para Alugar com rapidez:</strong>
+              <ul>
+                <li><strong>1. Seleção:</strong> Temos casas, apartamentos e quitinetes (mobiliados ou sem mobília);</li>
+                <li><strong>2. Visita:</strong> Conheça o imóvel presencialmente ou por vídeo;</li>
+                <li><strong>3. Cadastro e Garantia:</strong> Aprovação rápida por caução ou fiador;</li>
+                <li><strong>4. Contrato Online:</strong> Assinatura digital do Contrato de Locação e entrega das chaves.</li>
+              </ul>
+              Como deseja prosseguir?
+            </div>
+            <div class="chat-options-stack">
+              <button class="chat-opt-btn" onclick="chatSubAction('ver_aluguel')">Ver imóveis disponíveis para alugar</button>
+              <button class="chat-opt-btn" onclick="chatSubAction('garantias')">Explicar garantias (Caução / Fiador)</button>
+              <button class="chat-opt-btn" onclick="chatSubAction('docs_aluguel')">Documentos para locação</button>
+              <button class="chat-opt-btn primary" onclick="openConsultantHandoff('Alugar Imóvel')">Falar com Consultor Imobiliário</button>
+              <button class="chat-opt-btn subtle" onclick="resetChat()">Voltar ao menu inicial</button>
+            </div>
+          `);
+        }, 250);
+      } else if (flow === "vender") {
+        lastChatTopic = "Vender meu Imóvel";
+        appendUserMsg("Quero Vender meu imóvel");
+        setTimeout(() => {
+          appendBotHtml(`
+            <div class="msg bot">
+              <strong>Como funciona a Venda do seu imóvel conosco:</strong>
+              <ul>
+                <li><strong>1. Avaliação Real:</strong> Estimamos o valor justo pelo metro quadrado em Mossoró;</li>
+                <li><strong>2. Segurança Jurídica:</strong> Conferimos matrícula, IPTU e certidões;</li>
+                <li><strong>3. Lista de Transmissão:</strong> Enviamos seu imóvel na hora para compradores já cadastrados;</li>
+                <li><strong>4. Contrato Digital:</strong> Negociação formalizada com assinatura eletrônica.</li>
+              </ul>
+              Deseja ver os documentos necessários ou falar com o avaliador?
+            </div>
+            <div class="chat-options-stack">
+              <button class="chat-opt-btn" onclick="chatSubAction('docs_venda')">Quais documentos do imóvel preciso?</button>
+              <button class="chat-opt-btn" onclick="chatSubAction('avaliacao')">Como funciona a avaliação e comissão?</button>
+              <button class="chat-opt-btn primary" onclick="openConsultantHandoff('Vender Imóvel')">Falar com Consultor para Vender</button>
+              <button class="chat-opt-btn subtle" onclick="resetChat()">Voltar ao menu inicial</button>
+            </div>
+          `);
+        }, 250);
+      } else if (flow === "anunciar") {
+        lastChatTopic = "Anunciar Imóvel";
+        appendUserMsg("Quero Anunciar um imóvel");
+        setTimeout(() => {
+          appendBotHtml(`
+            <div class="msg bot">
+              <strong>Procedimento para Anunciar na Mossoró Imóveis:</strong>
+              <ul>
+                <li><strong>1. Captação:</strong> Registro de fotos profissionais e ficha técnica completa;</li>
+                <li><strong>2. Divulgação Total:</strong> Publicação no nosso site exclusivo e principais portais;</li>
+                <li><strong>3. Disparo Direto:</strong> Alerta automático via Lista de Transmissão (WhatsApp e E-mail) para clientes compatíveis;</li>
+                <li><strong>4. Gestão Completa:</strong> Triagem de interessados, visitas acompanhadas e contrato digital.</li>
+              </ul>
+              Você quer anunciar para venda ou para aluguel?
+            </div>
+            <div class="chat-options-stack">
+              <button class="chat-opt-btn" onclick="chatSubAction('anunciar_venda')">Anunciar para VENDA</button>
+              <button class="chat-opt-btn" onclick="chatSubAction('anunciar_aluguel')">Anunciar para ALUGUEL (Administração)</button>
+              <button class="chat-opt-btn primary" onclick="openConsultantHandoff('Anunciar Imóvel')">Falar com Consultor Imobiliário</button>
+              <button class="chat-opt-btn subtle" onclick="resetChat()">Voltar ao menu inicial</button>
+            </div>
+          `);
+        }, 250);
+      }
+    }
+
+    function chatSubAction(action) {
+      const mapUser = {
+        ver_venda: "Ver imóveis à venda no site",
+        financiamento: "Como funciona financiamento e FGTS?",
+        docs_compra: "Quais documentos preciso para comprar?",
+        ver_aluguel: "Ver imóveis disponíveis para alugar",
+        garantias: "Como funcionam as garantias (Caução/Fiador)?",
+        docs_aluguel: "Quais documentos preciso para alugar?",
+        docs_venda: "Quais documentos do imóvel preciso para vender?",
+        avaliacao: "Como funciona avaliação e comissão?",
+        anunciar_venda: "Quero anunciar para VENDA",
+        anunciar_aluguel: "Quero anunciar para ALUGUEL"
+      };
+      appendUserMsg(mapUser[action] || "Continuar");
+
+      setTimeout(() => {
+        let answer = "";
+        if (action === "ver_venda") {
+          switchView("site");
+          setPurpose("Venda");
+          document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" });
+          answer = "Pronto! Filtrei no site todos os imóveis disponíveis para <strong>Compra</strong>. Se quiser simular parcelas ou visitar algum específico, nosso consultor assume daqui.";
+        } else if (action === "ver_aluguel") {
+          switchView("site");
+          setPurpose("Aluguel");
+          document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" });
+          answer = "Listei no site todas as opções para <strong>Aluguel</strong> (casas, apartamentos e quitinetes, mobiliados ou sem mobília). Se desejar agendar visita ou consultar disponibilidade imediata, fale com nosso consultor.";
+        } else if (action === "financiamento") {
+          lastChatTopic = "Comprar — Financiamento e FGTS";
+          answer = "<strong>Financiamento Bancário e FGTS:</strong><br/>• Entrada média a partir de 20% do valor do imóvel;<br/>• Possibilidade de usar o saldo do FGTS como entrada ou amortização;<br/>• Analisamos seu crédito junto aos principais bancos sem custo.<br/><br/>Para calcular sua parcela exata com sua renda atual, encaminhamos para nosso consultor especialista.";
+        } else if (action === "docs_compra") {
+          lastChatTopic = "Comprar — Documentação";
+          answer = "<strong>Documentos básicos para Compra:</strong><br/>• RG/CNH e CPF (e do cônjuge, se casado);<br/>• Certidão de nascimento ou casamento;<br/>• Comprovante de residência atualizado;<br/>• Comprovante de renda (caso haja financiamento).<br/><br/>Ficou alguma dúvida específica sobre certidões ou matrícula? Fale direto com nosso consultor.";
+        } else if (action === "garantias") {
+          lastChatTopic = "Alugar — Garantias Locatícias";
+          answer = "<strong>Garantias aceitas na locação:</strong><br/>• <strong>Caução:</strong> Depósito garantia que fica protegido em conta e é devolvido ao fim do contrato conforme vistoria;<br/>• <strong>Fiador:</strong> Pessoa com imóvel quitado e renda compatível;<br/>• <strong>Seguro Fiança:</strong> Aprovação ágil sem precisar de fiador.<br/><br/>Para confirmar qual garantia o proprietário do imóvel escolhido aceita, fale com nosso consultor.";
+        } else if (action === "docs_aluguel") {
+          lastChatTopic = "Alugar — Documentação";
+          answer = "<strong>Documentos para Alugar:</strong><br/>• RG/CNH e CPF;<br/>• Comprovante de renda (3 últimos contracheques, extratos ou IR);<br/>• Comprovante de endereço atual.<br/><br/>Para enviar seus documentos ou tirar dúvidas sobre aprovação cadastral, conecte-se com nosso consultor.";
+        } else if (action === "docs_venda") {
+          lastChatTopic = "Vender — Documentação do Imóvel";
+          answer = "<strong>Documentos principais para Venda:</strong><br/>• Matrícula atualizada do imóvel (Registro de Imóveis);<br/>• Carnê de IPTU e certidão negativa de débitos municipais;<br/>• RG/CPF do(s) proprietário(s).<br/><br/>Se o imóvel ainda estiver financiado ou em inventário, nosso consultor orienta passo a passo como regularizar.";
+        } else if (action === "avaliacao") {
+          lastChatTopic = "Vender — Avaliação e Comissão";
+          answer = "Nossa equipe faz uma <strong>avaliação presencial gratuita</strong> comparando imóveis vendidos na mesma região em Mossoró para definir o preço ideal de venda rápida, com transparência total sobre a taxa de corretagem em contrato.";
+        } else if (action === "anunciar_venda") {
+          lastChatTopic = "Anunciar para Venda";
+          answer = "Ótimo! Para anunciar seu imóvel para <strong>Venda</strong>, precisamos apenas agendar a visita de captação para fotos, conferência de metragem e assinatura da autorização de anúncio.";
+        } else if (action === "anunciar_aluguel") {
+          lastChatTopic = "Anunciar para Aluguel";
+          answer = "Excelente! Na modalidade de <strong>Locação</strong>, a Mossoró Imóveis cuida da divulgação, análise do inquilino, vistoria detalhada com fotos e contrato digital de aluguel.";
+        }
+
+        appendBotHtml(`
+          <div class="msg bot">${answer}</div>
+          <div class="chat-options-stack">
+            <button class="chat-opt-btn primary" onclick="openConsultantHandoff('${lastChatTopic}')">Falar com Consultor Imobiliário</button>
+            <button class="chat-opt-btn subtle" onclick="resetChat()">Escolher outra opção do menu</button>
+          </div>
+        `);
+      }, 250);
+    }
+
+    function openConsultantHandoff(topic) {
+      lastChatTopic = topic || lastChatTopic;
+      appendUserMsg("Falar com um Consultor Imobiliário");
+      setTimeout(() => {
+        const waText = encodeURIComponent(`Olá! Estava no atendimento do site da Mossoró Imóveis sobre "${lastChatTopic}" e gostaria de falar com um consultor.`);
+        appendBotHtml(`
+          <div class="msg bot">
+            Certo! Quando o atendimento precisa de análise personalizada, um <strong>Consultor Imobiliário da Mossoró Imóveis</strong> assume exatamente de onde paramos.<br/><br/>
+            <strong>Assunto registrado:</strong> ${lastChatTopic}
+          </div>
+          <div class="chat-handoff-box">
+            <div style="font-size:12px; font-weight:700; color:var(--blue-navy);">Receber contato do consultor agora:</div>
+            <input type="text" id="handoffName" placeholder="Seu nome completo" />
+            <input type="text" id="handoffPhone" placeholder="Seu WhatsApp (84) 99999-0000" />
+            <button class="chat-opt-btn primary" onclick="submitHandoff()">Enviar para o Consultor</button>
+            <a class="chat-opt-btn whatsapp" style="text-decoration:none;" href="https://wa.me/5584999999999?text=${waText}" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              Abrir WhatsApp do Consultor
+            </a>
+            <button class="chat-opt-btn subtle" onclick="resetChat()">Voltar ao menu inicial</button>
+          </div>
+        `);
+      }, 250);
+    }
+
+    function submitHandoff() {
+      const name = document.getElementById("handoffName").value.trim() || "Cliente";
+      const phone = document.getElementById("handoffPhone").value.trim() || "(não informado)";
+      document.querySelectorAll("#chatBody .chat-handoff-box").forEach(el => el.remove());
+      appendBotHtml(`
+        <div class="msg bot" style="border-color:#10B981; background:#ECFDF5; color:#065F46;">
+          <strong>Solicitação enviada ao Consultor!</strong><br/>
+          Protocolo #MI-2026 criado para <strong>${name}</strong> (${phone}).<br/>
+          O consultor recebeu o resumo sobre <strong>${lastChatTopic}</strong> e entrará em contato em instantes.
+        </div>
+        <div class="chat-options-stack">
+          <button class="chat-opt-btn subtle" onclick="resetChat()">Iniciar novo atendimento</button>
+        </div>
+      `);
+    }
+
+    function handleTypedChat() {
+      const input = document.getElementById("chatInput");
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = "";
+      const low = text.toLowerCase();
+
+      if (low.includes("alug")) return selectFlow("alugar");
+      if (low.includes("compr")) return selectFlow("comprar");
+      if (low.includes("vend")) return selectFlow("vender");
+      if (low.includes("anunc")) return selectFlow("anunciar");
+      if (low.includes("consultor") || low.includes("corretor") || low.includes("humano") || low.includes("atendente")) {
+        return openConsultantHandoff(text);
+      }
+
+      appendUserMsg(text);
+      setTimeout(() => {
+        appendBotHtml(`
+          <div class="msg bot">
+            Entendi sua mensagem sobre "<strong>${text}</strong>". Para te dar a melhor orientação automática ou encaminhar ao especialista certo, escolha abaixo ou fale direto com nosso consultor:
+          </div>
+          <div class="chat-options-grid">
+            <button class="chat-opt-btn" onclick="selectFlow('comprar')">Comprar</button>
+            <button class="chat-opt-btn" onclick="selectFlow('alugar')">Alugar</button>
+            <button class="chat-opt-btn" onclick="selectFlow('vender')">Vender</button>
+            <button class="chat-opt-btn" onclick="selectFlow('anunciar')">Anunciar</button>
+          </div>
+          <div class="chat-options-stack">
+            <button class="chat-opt-btn primary" onclick="openConsultantHandoff('${text.replace(/'/g, '')}')">Falar com Consultor Imobiliário</button>
+          </div>
+        `);
+      }, 280);
+    }
+
+    /* Inicializa o chat com boas-vindas e as 4 opções */
+    resetChat();
     if (window.innerWidth > 980) {
       document.getElementById("chatWidget").classList.add("open");
     }
