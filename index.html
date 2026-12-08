@@ -29,7 +29,6 @@
     svg { flex-shrink: 0; }
     img { display: block; max-width: 100%; }
 
-    /* NAVBAR */
     header {
       background: #FFFFFF;
       border-bottom: 1px solid var(--border);
@@ -134,7 +133,6 @@
     }
     .mobile-menu a:hover, .mobile-menu button:hover { background: #EFF6FF; color: var(--blue-royal); }
 
-    /* HERO */
     .hero {
       position: relative;
       background: #FFFFFF;
@@ -150,12 +148,7 @@
       z-index: 1;
       overflow: hidden;
     }
-    .hero-desktop-bg img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
+    .hero-desktop-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
     .hero-desktop-bg::before {
       content: "";
       position: absolute;
@@ -199,12 +192,7 @@
       margin-bottom: 14px;
       letter-spacing: -1px;
     }
-    .hero p {
-      font-size: 17px;
-      color: #334155;
-      max-width: 470px;
-      margin-bottom: 28px;
-    }
+    .hero p { font-size: 17px; color: #334155; max-width: 470px; margin-bottom: 28px; }
     .hero p strong { color: var(--blue-royal); }
 
     .search-bar {
@@ -218,256 +206,195 @@
       box-shadow: 0 14px 36px rgba(11, 37, 69, 0.14);
       border: 1px solid #E2E8F0;
     }
-    .search-bar input {
-      flex: 1;
-      border: none;
-      outline: none;
-      font-size: 14px;
-      color: var(--text);
-      min-width: 120px;
-    }
+    .search-bar input { flex: 1; border: none; outline: none; font-size: 14px; color: var(--text); min-width: 120px; }
     .icon-btn-mic {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: #475569;
+      width: 38px; height: 38px; border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center; color: #475569;
     }
     .icon-btn-mic:hover { background: #F1F5F9; color: var(--blue-royal); }
     .btn-search {
-      background: var(--blue-royal);
-      color: #fff;
-      padding: 12px 28px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 14px;
-      white-space: nowrap;
+      background: var(--blue-royal); color: #fff; padding: 12px 28px;
+      border-radius: 10px; font-weight: 700; font-size: 14px; white-space: nowrap;
     }
     .btn-search:hover { background: #003580; }
 
-    /* FILTROS */
-    .filters-section {
-      max-width: 1260px;
-      margin: 24px auto 0;
-      padding: 0 24px;
-    }
+    .filters-section { max-width: 1260px; margin: 24px auto 0; padding: 0 24px; }
     .filters-card {
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 16px 20px;
-      box-shadow: var(--shadow-sm);
+      background: #FFFFFF; border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px 20px; box-shadow: var(--shadow-sm);
     }
     .purpose-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-bottom: 14px;
-      margin-bottom: 14px;
-      border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border);
     }
     .purpose-pills { display: flex; gap: 8px; flex-wrap: wrap; }
     .pill-purpose {
-      padding: 7px 18px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-      background: #F1F5F9;
-      color: #334155;
+      padding: 7px 18px; border-radius: 999px; font-size: 13px; font-weight: 700;
+      background: #F1F5F9; color: #334155;
     }
     .pill-purpose.active { background: var(--blue-royal); color: #fff; }
     .pill-purpose.rent.active { background: var(--gold); color: #0B2545; }
 
-    .filters-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-      align-items: end;
-    }
+    .filters-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; align-items: end; }
     .filter-field label {
-      display: block;
-      font-size: 11px;
-      font-weight: 800;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 5px;
-      letter-spacing: 0.4px;
+      display: block; font-size: 11px; font-weight: 800; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 5px; letter-spacing: 0.4px;
     }
     .filter-field select {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #CBD5E1;
-      border-radius: 10px;
-      font-size: 13px;
-      font-weight: 600;
-      background: #fff;
-      color: var(--text);
-      outline: none;
+      width: 100%; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px;
+      font-size: 13px; font-weight: 600; background: #fff; color: var(--text); outline: none;
     }
     .btn-reset {
-      width: 100%;
-      padding: 10px 14px;
-      border-radius: 10px;
-      border: 1px solid #CBD5E1;
-      background: #F8FAFC;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--blue-royal);
+      width: 100%; padding: 10px 14px; border-radius: 10px; border: 1px solid #CBD5E1;
+      background: #F8FAFC; font-size: 13px; font-weight: 700; color: var(--blue-royal);
     }
     .btn-reset:hover { background: #EFF6FF; }
 
-    /* VITRINE DE IMÓVEIS */
-    .section { max-width: 1260px; margin: 28px auto 70px; padding: 0 24px; }
+    .section { max-width: 1260px; margin: 28px auto 50px; padding: 0 24px; }
     .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 20px;
-      flex-wrap: wrap;
-      gap: 10px;
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 18px; flex-wrap: wrap; gap: 10px;
     }
-    .section-head h2 { font-size: 24px; font-weight: 800; color: var(--blue-navy); }
+    .section-head h2 {
+      font-size: 23px; font-weight: 800; color: var(--blue-navy);
+      display: inline-flex; align-items: center; gap: 8px;
+    }
     .link-all {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--blue-royal);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+      font-size: 13px; font-weight: 700; color: var(--blue-royal);
+      display: inline-flex; align-items: center; gap: 6px;
     }
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 22px;
+    .featured-strip {
+      background: linear-gradient(180deg, #FFFBEB 0%, #F8FAFC 100%);
+      border: 1px solid #FDE68A;
+      border-radius: 20px;
+      padding: 22px;
+      margin-bottom: 36px;
     }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 22px; }
     .card {
-      background: #fff;
-      border-radius: 16px;
-      border: 1px solid var(--border);
-      overflow: hidden;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
+      background: #fff; border-radius: 16px; border: 1px solid var(--border);
+      overflow: hidden; box-shadow: var(--shadow-sm); display: flex; flex-direction: column;
       transition: transform .2s, box-shadow .2s;
     }
+    .card.is-featured { border: 2px solid var(--gold); }
     .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 
-    .card-thumb {
-      width: 100%;
-      height: 195px;
-      position: relative;
-      overflow: hidden;
-      background: #E2E8F0;
-      flex-shrink: 0;
-    }
+    .card-thumb { width: 100%; height: 195px; position: relative; overflow: hidden; background: #E2E8F0; flex-shrink: 0; }
     .card-thumb img { width: 100%; height: 100%; object-fit: cover; }
     .card-badges {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      right: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      z-index: 3;
+      position: absolute; top: 10px; left: 10px; right: 10px;
+      display: flex; align-items: center; justify-content: space-between; gap: 6px; z-index: 3;
     }
     .badge-group { display: flex; gap: 5px; flex-wrap: nowrap; overflow: hidden; }
     .pill-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 4px 9px;
-      border-radius: 999px;
-      font-size: 10.5px;
-      font-weight: 700;
-      white-space: nowrap;
+      display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px;
+      border-radius: 999px; font-size: 10.5px; font-weight: 700; white-space: nowrap;
       box-shadow: 0 2px 6px rgba(0,0,0,0.18);
     }
     .pill-blue { background: #0056B3; color: #fff; }
     .pill-gold { background: var(--gold-pill); color: #0F172A; }
 
     .btn-fav {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.95);
-      color: #334155;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
-      flex-shrink: 0;
+      width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,0.95);
+      color: #334155; display: inline-flex; align-items: center; justify-content: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18); flex-shrink: 0;
     }
     .btn-fav.liked { color: #EF4444; }
 
     .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
     .card-subtags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
-    .subtag { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+    .subtag { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; display: inline-flex; align-items: center; gap: 4px; }
     .subtag-venda { background: #DBEAFE; color: #1E40AF; }
     .subtag-aluguel { background: #FEF3C7; color: #92400E; }
     .subtag-mob { background: #ECFDF5; color: #065F46; }
     .subtag-sem { background: #F1F5F9; color: #475569; }
+    .subtag-destaque { background: #FFB300; color: #0B2545; }
 
     .card-title { font-size: 17px; font-weight: 800; color: var(--blue-navy); margin-bottom: 4px; }
     .card-loc { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 4px; margin-bottom: 8px; }
     .card-price { font-size: 20px; font-weight: 900; color: var(--blue-royal); margin-bottom: 12px; }
     .card-specs {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-      margin-top: auto;
-      gap: 8px;
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 12px; border-top: 1px solid var(--border); margin-top: auto; gap: 8px;
     }
     .specs-icons { display: flex; gap: 12px; color: #475569; font-size: 13px; font-weight: 700; }
     .spec-item { display: inline-flex; align-items: center; gap: 4px; }
     .btn-contract-sm {
-      background: #EFF6FF;
-      color: var(--blue-royal);
-      padding: 7px 13px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      white-space: nowrap;
+      background: #EFF6FF; color: var(--blue-royal); padding: 7px 13px;
+      border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap;
     }
     .btn-contract-sm:hover { background: var(--blue-royal); color: #fff; }
 
-    /* PAINEL ADMIN */
     .admin-panel { display: none; max-width: 1260px; margin: 28px auto 70px; padding: 0 24px; }
     .admin-panel.active { display: block; }
     .admin-topbar {
+      background: #fff; border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px 20px; display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 12px; margin-bottom: 18px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .kpi-card {
       background: #fff;
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 16px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 22px;
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
     }
+    .kpi-label { font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+    .kpi-value { font-size: 26px; font-weight: 900; color: var(--blue-royal); }
+    .kpi-sub { font-size: 11px; color: var(--success); font-weight: 700; margin-top: 2px; }
+
+    .admin-tabs-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+      background: #fff;
+      padding: 8px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+    .admin-tab-btn {
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #334155;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .admin-tab-btn.active { background: var(--blue-royal); color: #fff; }
+    .admin-tab-content { display: none; }
+    .admin-tab-content.active { display: block; }
+
     .admin-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 22px; }
-    .panel-box { background: #fff; border-radius: 18px; padding: 24px; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
-    .form-group { margin-bottom: 14px; }
-    .form-group label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 5px; color: #334155; }
+    .panel-box { background: #fff; border-radius: 18px; padding: 22px; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
+    .form-group { margin-bottom: 13px; }
+    .form-group label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 5px; color: #334155; }
     .form-group input, .form-group select, .form-group textarea {
-      width: 100%; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; font-size: 14px; background: #fff;
+      width: 100%; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; font-size: 13.5px; background: #fff;
     }
     .btn-solid-primary {
       background: var(--blue-royal); color: #fff; padding: 12px 18px; border-radius: 999px;
       font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     }
+    .btn-solid-primary:hover { background: #003580; }
     .btn-solid-success {
       background: var(--success); color: #fff; padding: 12px 18px; border-radius: 999px;
       font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    }
+    .btn-solid-gold {
+      background: var(--gold); color: #0B2545; padding: 11px 18px; border-radius: 999px;
+      font-weight: 800; font-size: 13.5px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     }
     .btn-lock-out {
       background: #FEE2E2; color: #991B1B; padding: 9px 16px; border-radius: 999px;
@@ -476,162 +403,110 @@
     .progress-bar { height: 10px; background: #E2E8F0; border-radius: 999px; overflow: hidden; margin: 12px 0; }
     .progress-fill { height: 100%; width: 0%; background: var(--success); transition: width 0.35s ease; }
 
-    /* CHATBOT AVANÇADO COM FLUXO GUIADO E TRANSBORDO PARA CONSULTOR */
-    .chat-fab {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      z-index: 90;
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      background: var(--blue-royal);
-      color: #fff;
-      box-shadow: 0 10px 26px rgba(0, 71, 171, 0.42);
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 11px 10px; border-bottom: 1px solid var(--border); }
+    th { font-size: 11px; text-transform: uppercase; color: var(--muted); font-weight: 800; }
+    .toggle-destaque {
+      padding: 5px 12px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .toggle-destaque.on { background: #FEF3C7; color: #92400E; border: 1px solid #F59E0B; }
+    .toggle-destaque.off { background: #F1F5F9; color: #64748B; border: 1px solid #CBD5E1; }
+
+    .contract-type-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .contract-type-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      text-align: left;
       display: flex;
-      align-items: center;
-      justify-content: center;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .contract-type-card.active {
+      border-color: var(--blue-royal);
+      background: #EFF6FF;
+      box-shadow: 0 6px 18px rgba(0, 71, 171, 0.12);
+    }
+    .contract-type-card strong { font-size: 13.5px; color: var(--blue-navy); }
+    .contract-type-card span { font-size: 11.5px; color: var(--muted); }
+
+    .contract-builder-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    .admin-contract-preview {
+      background: #FFFDF7;
+      border: 1px solid #CBD5E1;
+      border-radius: 14px;
+      padding: 20px;
+      font-size: 13px;
+      line-height: 1.65;
+      color: #1E293B;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .chat-fab {
+      position: fixed; bottom: 20px; right: 20px; z-index: 90; width: 58px; height: 58px;
+      border-radius: 50%; background: var(--blue-royal); color: #fff;
+      box-shadow: 0 10px 26px rgba(0, 71, 171, 0.42); display: flex; align-items: center; justify-content: center;
     }
     .chat-widget {
-      position: fixed;
-      bottom: 88px;
-      right: 20px;
-      width: 365px;
-      max-width: calc(100vw - 28px);
-      background: #fff;
-      border-radius: 20px;
-      box-shadow: 0 22px 55px rgba(15, 23, 42, 0.25);
-      border: 1px solid var(--border);
-      display: none;
-      flex-direction: column;
-      z-index: 95;
-      overflow: hidden;
+      position: fixed; bottom: 88px; right: 20px; width: 365px; max-width: calc(100vw - 28px);
+      background: #fff; border-radius: 20px; box-shadow: 0 22px 55px rgba(15, 23, 42, 0.25);
+      border: 1px solid var(--border); display: none; flex-direction: column; z-index: 95; overflow: hidden;
     }
     .chat-widget.open { display: flex; }
     .chat-header {
-      background: linear-gradient(135deg, #0047AB, #0077D9);
-      color: #fff;
-      padding: 13px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      background: linear-gradient(135deg, #0047AB, #0077D9); color: #fff; padding: 13px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
     .chat-bot-avatar {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.2);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
+      width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,0.2);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
     }
     .chat-body {
-      padding: 14px;
-      background: #F8FAFC;
-      height: 350px;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+      padding: 14px; background: #F8FAFC; height: 350px; overflow-y: auto;
+      display: flex; flex-direction: column; gap: 10px;
     }
     .msg { max-width: 90%; padding: 10px 13px; border-radius: 14px; font-size: 13px; line-height: 1.45; }
     .msg.user { background: var(--blue-royal); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; font-weight: 600; }
-    .msg.bot { background: #fff; border: 1px solid var(--border); align-self: flex-start; border-bottom-left-radius: 4px; color: #1E293B; box-shadow: 0 2px 6px rgba(15,23,42,0.03); }
+    .msg.bot { background: #fff; border: 1px solid var(--border); align-self: flex-start; border-bottom-left-radius: 4px; color: #1E293B; }
     .msg.bot ul { margin: 8px 0 4px 16px; }
     .msg.bot li { margin-bottom: 4px; }
-
-    /* Botões interativos dentro do chat */
-    .chat-options-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 7px;
-      margin-top: 4px;
-      align-self: stretch;
-    }
-    .chat-options-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-top: 4px;
-      align-self: stretch;
-    }
+    .chat-options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 4px; align-self: stretch; }
+    .chat-options-stack { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; align-self: stretch; }
     .chat-opt-btn {
-      background: #FFFFFF;
-      border: 1.5px solid #BFDBFE;
-      color: var(--blue-royal);
-      padding: 9px 12px;
-      border-radius: 12px;
-      font-size: 12.5px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      text-align: left;
-      box-shadow: 0 2px 6px rgba(0,71,171,0.05);
+      background: #FFFFFF; border: 1.5px solid #BFDBFE; color: var(--blue-royal);
+      padding: 9px 12px; border-radius: 12px; font-size: 12.5px; font-weight: 700;
+      display: inline-flex; align-items: center; gap: 7px; text-align: left;
     }
     .chat-opt-btn:hover { background: #EFF6FF; border-color: var(--blue-royal); }
-    .chat-opt-btn.primary {
-      background: var(--blue-royal);
-      color: #fff;
-      border-color: var(--blue-royal);
-      justify-content: center;
-    }
-    .chat-opt-btn.primary:hover { background: #003580; }
-    .chat-opt-btn.gold {
-      background: var(--gold);
-      color: #0B2545;
-      border-color: var(--gold);
-      justify-content: center;
-    }
-    .chat-opt-btn.whatsapp {
-      background: #16A34A;
-      color: #fff;
-      border-color: #16A34A;
-      justify-content: center;
-    }
-    .chat-opt-btn.subtle {
-      background: #F1F5F9;
-      border-color: #E2E8F0;
-      color: #475569;
-      justify-content: center;
-      font-size: 11.5px;
-    }
-
+    .chat-opt-btn.primary { background: var(--blue-royal); color: #fff; border-color: var(--blue-royal); justify-content: center; }
+    .chat-opt-btn.whatsapp { background: #16A34A; color: #fff; border-color: #16A34A; justify-content: center; }
+    .chat-opt-btn.subtle { background: #F1F5F9; border-color: #E2E8F0; color: #475569; justify-content: center; font-size: 11.5px; }
     .chat-handoff-box {
-      background: #fff;
-      border: 1.5px solid #93C5FD;
-      border-radius: 14px;
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
+      background: #fff; border: 1.5px solid #93C5FD; border-radius: 14px; padding: 12px;
+      display: flex; flex-direction: column; gap: 8px;
     }
-    .chat-handoff-box input {
-      width: 100%;
-      padding: 8px 10px;
-      border: 1px solid #CBD5E1;
-      border-radius: 8px;
-      font-size: 12.5px;
-      outline: none;
-    }
-
-    .chat-footer {
-      padding: 9px 12px;
-      background: #fff;
-      border-top: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
+    .chat-handoff-box input { width: 100%; padding: 8px 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 12.5px; outline: none; }
+    .chat-footer { padding: 9px 12px; background: #fff; border-top: 1px solid var(--border); display: flex; align-items: center; gap: 6px; }
     .chat-footer input { flex: 1; border: none; outline: none; font-size: 13px; padding: 6px; }
     .btn-send-circle {
       width: 36px; height: 36px; border-radius: 50%; background: var(--blue-royal); color: #fff;
       display: inline-flex; align-items: center; justify-content: center;
     }
 
-    /* MODAIS */
     .modal-backdrop {
       position: fixed; inset: 0; background: rgba(15, 23, 42, 0.65);
       display: none; align-items: center; justify-content: center; z-index: 120; padding: 16px;
@@ -670,11 +545,11 @@
       .hero-mobile-photo { display: block; }
       .hero-inner { padding: 20px 20px 30px; }
       .hero h1, .hero p { max-width: 100%; }
-      .filters-grid { grid-template-columns: repeat(2, 1fr); }
-      .admin-grid { grid-template-columns: 1fr; }
+      .filters-grid, .kpi-grid, .contract-type-grid { grid-template-columns: repeat(2, 1fr); }
+      .admin-grid, .contract-builder-grid { grid-template-columns: 1fr; }
     }
-    @media (max-width: 540px) {
-      .filters-grid { grid-template-columns: 1fr; }
+    @media (max-width: 560px) {
+      .filters-grid, .kpi-grid, .contract-type-grid { grid-template-columns: 1fr; }
       .search-bar { padding: 6px 6px 6px 12px; }
       .btn-search { padding: 10px 16px; }
     }
@@ -682,7 +557,6 @@
 </head>
 <body>
 
-  <!-- NAVBAR -->
   <header>
     <div class="nav-container">
       <a href="#" class="logo-wrap" onclick="switchView('site')">
@@ -702,12 +576,12 @@
 
       <nav class="nav-links">
         <a href="#" class="active" onclick="setPurpose('Todos'); switchView('site')">Início</a>
+        <a href="#destaques" onclick="switchView('site')">Destaques</a>
         <a href="#catalogo" onclick="setPurpose('Todos'); switchView('site')">Imóveis</a>
         <a href="#catalogo" onclick="setPurpose('Aluguel'); switchView('site')">Aluguéis</a>
-        <a href="#" onclick="openContractModal(1)">Contratos</a>
         <button onclick="requestAdminAccess()">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          Admin
+          Painel Admin
         </button>
       </nav>
 
@@ -734,6 +608,7 @@
 
     <div class="mobile-menu" id="mobileMenu">
       <a href="#" onclick="setPurpose('Todos'); switchView('site'); toggleMobileMenu()">Início — Todos os Imóveis</a>
+      <a href="#destaques" onclick="switchView('site'); toggleMobileMenu()">Imóveis em Destaque</a>
       <a href="#catalogo" onclick="setPurpose('Venda'); switchView('site'); toggleMobileMenu()">Comprar Imóvel</a>
       <a href="#catalogo" onclick="setPurpose('Aluguel'); switchView('site'); toggleMobileMenu()">Alugar (Casas, Apts, Quitinetes)</a>
       <button onclick="openLoginModal(); toggleMobileMenu()">Entrar com Google / Cadastrar</button>
@@ -744,7 +619,6 @@
     </div>
   </header>
 
-  <!-- SITE PÚBLICO -->
   <main id="siteView">
     <section class="hero">
       <div class="hero-desktop-bg">
@@ -774,7 +648,6 @@
       </div>
     </section>
 
-    <!-- FILTROS -->
     <section class="filters-section" id="catalogo">
       <div class="filters-card">
         <div class="purpose-row">
@@ -824,10 +697,22 @@
       </div>
     </section>
 
-    <!-- VITRINE -->
-    <section class="section">
+    <section class="section" id="destaques" style="margin-bottom: 18px;">
+      <div class="featured-strip">
+        <div class="section-head" style="margin-bottom: 14px;">
+          <h2>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#FFB300" stroke="#B45309" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Imóveis em Destaque
+          </h2>
+          <span style="font-size:12px; font-weight:700; color:#92400E;">Selecionados pela Imobiliária Mossoró Imóveis</span>
+        </div>
+        <div class="grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" style="margin-top: 10px;">
       <div class="section-head">
-        <h2>Imóveis à Venda e Para Alugar</h2>
+        <h2>Todos os Imóveis à Venda e Para Alugar</h2>
         <button class="link-all" onclick="resetFilters()">
           Ver todos os imóveis
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
@@ -837,12 +722,11 @@
     </section>
   </main>
 
-  <!-- PAINEL ADMIN (SENHA: mossoro2026) -->
   <section class="admin-panel" id="adminView">
     <div class="admin-topbar">
       <div>
         <h2 style="font-size:20px; color:var(--blue-navy);">Painel Administrativo Exclusivo — Mossoró Imóveis</h2>
-        <p style="font-size:13px; color:var(--muted);">Acesso protegido por senha. Cadastre novos imóveis e dispare para toda a Lista de Transmissão.</p>
+        <p style="font-size:13px; color:var(--muted);">Gerencie destaques, acompanhe cliques em tempo real, dispare transmissões e feche os 4 tipos de contratos online.</p>
       </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
         <button class="btn-client-area" onclick="switchView('site')">Voltar ao Site</button>
@@ -853,62 +737,245 @@
       </div>
     </div>
 
-    <div class="admin-grid">
-      <div class="panel-box">
-        <h3 style="color:var(--blue-navy); margin-bottom:14px;">1. Cadastrar Novo Imóvel no Site</h3>
-        <div class="form-group">
-          <label>Título do Imóvel</label>
-          <input type="text" id="newTitle" value="Casa de Alto Padrão 3 Suítes" />
-        </div>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Total de Cliques no Site</div>
+        <div class="kpi-value" id="kpiTotalClicks">1.842</div>
+        <div class="kpi-sub">Atualizado em tempo real</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Cliques em Contratos / Fechar Online</div>
+        <div class="kpi-value" id="kpiContractClicks">146</div>
+        <div class="kpi-sub">Alta intenção de fechamento</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Imóveis em Destaque Ativos</div>
+        <div class="kpi-value" id="kpiFeaturedCount">3</div>
+        <div class="kpi-sub">Exibidos no topo do site</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Contratos Emitidos Online</div>
+        <div class="kpi-value" id="kpiContractsIssued">18</div>
+        <div class="kpi-sub">Aluguel, Venda, Arrendamento e Adm.</div>
+      </div>
+    </div>
+
+    <div class="admin-tabs-bar">
+      <button class="admin-tab-btn active" id="admBtnImoveis" onclick="switchAdminTab('imoveis')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        Imóveis, Destaques & Cliques
+      </button>
+      <button class="admin-tab-btn" id="admBtnContratos" onclick="switchAdminTab('contratos')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        Contratos (4 Modalidades)
+      </button>
+      <button class="admin-tab-btn" id="admBtnTransmissao" onclick="switchAdminTab('transmissao')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+        Lista de Transmissão
+      </button>
+    </div>
+
+    <div class="admin-tab-content active" id="admTabImoveis">
+      <div class="admin-grid">
+        <div class="panel-box">
+          <h3 style="color:var(--blue-navy); margin-bottom:14px;">Cadastrar Novo Imóvel no Site</h3>
           <div class="form-group">
-            <label>Finalidade</label>
-            <select id="newPurpose">
-              <option value="Venda">Venda</option>
-              <option value="Aluguel">Aluguel</option>
-            </select>
+            <label>Título do Imóvel</label>
+            <input type="text" id="newTitle" value="Casa Duplex Alto Padrão 3 Suítes" />
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+            <div class="form-group">
+              <label>Finalidade</label>
+              <select id="newPurpose"><option value="Venda">Venda</option><option value="Aluguel">Aluguel</option></select>
+            </div>
+            <div class="form-group">
+              <label>Tipo</label>
+              <select id="newType"><option value="Casa">Casa</option><option value="Apartamento">Apartamento</option><option value="Quitinete">Quitinete</option></select>
+            </div>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+            <div class="form-group">
+              <label>Mobília</label>
+              <select id="newFurnished"><option value="Sem mobília">Sem mobília</option><option value="Mobiliado">Mobiliado</option></select>
+            </div>
+            <div class="form-group">
+              <label>Bairro</label>
+              <select id="newNeighborhood">
+                <option value="Nova Betânia">Nova Betânia</option>
+                <option value="Alto de São Manoel">Alto de São Manoel</option>
+                <option value="Centro">Centro</option>
+                <option value="Abolição">Abolição</option>
+                <option value="Costa e Silva">Costa e Silva</option>
+              </select>
+            </div>
           </div>
           <div class="form-group">
-            <label>Tipo</label>
-            <select id="newType">
-              <option value="Casa">Casa</option>
-              <option value="Apartamento">Apartamento</option>
-              <option value="Quitinete">Quitinete</option>
-            </select>
+            <label>Valor (R$)</label>
+            <input type="text" id="newPrice" value="R$ 890.000,00" />
+          </div>
+          <label style="display:flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:var(--blue-navy); margin-bottom:14px;">
+            <input type="checkbox" id="newFeatured" checked />
+            Colocar este imóvel na seção "Imóveis em Destaque"
+          </label>
+          <button class="btn-solid-primary" style="width:100%;" onclick="publishPropertyDemo()">
+            Publicar Imóvel no Site
+          </button>
+        </div>
+
+        <div class="panel-box">
+          <h3 style="color:var(--blue-navy); margin-bottom:6px;">Controle de Destaques e Cliques por Imóvel</h3>
+          <p style="font-size:12.5px; color:var(--muted); margin-bottom:12px;">Clique no botão de Destaque para colocar ou retirar qualquer imóvel da vitrine principal.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Imóvel / Bairro</th>
+                  <th>Cliques</th>
+                  <th>Destaque no Site</th>
+                </tr>
+              </thead>
+              <tbody id="adminPropertiesTable"></tbody>
+            </table>
           </div>
         </div>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
-          <div class="form-group">
-            <label>Mobília</label>
-            <select id="newFurnished">
-              <option value="Sem mobília">Sem mobília</option>
-              <option value="Mobiliado">Mobiliado</option>
-            </select>
+      </div>
+    </div>
+
+    <div class="admin-tab-content" id="admTabContratos">
+      <div class="panel-box" style="margin-bottom: 20px;">
+        <h3 style="color:var(--blue-navy); margin-bottom:6px;">Selecione o Modelo de Contrato para Fechamento Online</h3>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:14px;">Escolha uma das 4 modalidades abaixo, vincule o imóvel e preencha os dados do contratante.</p>
+
+        <div class="contract-type-grid">
+          <button class="contract-type-card active" id="ctCardAluguel" onclick="selectAdminContractType('aluguel')">
+            <strong>1. Contrato de Aluguel</strong>
+            <span>Locação residencial ou comercial com garantia</span>
+          </button>
+          <button class="contract-type-card" id="ctCardCompra" onclick="selectAdminContractType('compra')">
+            <strong>2. Compra e Venda</strong>
+            <span>Promessa de compra e venda com sinal e parcelas</span>
+          </button>
+          <button class="contract-type-card" id="ctCardArrendamento" onclick="selectAdminContractType('arrendamento')">
+            <strong>3. Arrendamento</strong>
+            <span>Arrendamento comercial, galpão ou área rural</span>
+          </button>
+          <button class="contract-type-card" id="ctCardAdministracao" onclick="selectAdminContractType('administracao')">
+            <strong>4. Adm. Imóveis e Condomínios</strong>
+            <span>Gestão de locações, taxas, síndico e vistoria</span>
+          </button>
+        </div>
+
+        <div class="contract-builder-grid">
+          <div style="background:#F8FAFC; border:1px solid var(--border); border-radius:14px; padding:18px;">
+            <h4 style="color:var(--blue-royal); margin-bottom:12px; font-size:15px;">Parte 1 — Dados do Imóvel / Condomínio</h4>
+            <div class="form-group">
+              <label>Selecionar Imóvel Cadastrado (preenche automático)</label>
+              <select id="admContractPropSelect" onchange="fillAdminContractFromProperty()"></select>
+            </div>
+            <div class="form-group">
+              <label id="lblPropTitle">Descrição / Identificação do Imóvel</label>
+              <input type="text" id="admPropDesc" />
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+              <div class="form-group">
+                <label>Endereço / Bairro em Mossoró</label>
+                <input type="text" id="admPropAddress" />
+              </div>
+              <div class="form-group">
+                <label>Matrícula / Registro / Unidades</label>
+                <input type="text" id="admPropReg" value="Matrícula 18.420 — 1º Ofício Mossoró" />
+              </div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+              <div class="form-group">
+                <label id="lblPropValue">Valor / Aluguel / Taxa</label>
+                <input type="text" id="admPropValue" />
+              </div>
+              <div class="form-group">
+                <label id="lblPropExtra">Prazo / Garantia / Condição</label>
+                <input type="text" id="admPropExtra" value="Prazo 30 meses • Caução 2 meses" />
+              </div>
+            </div>
           </div>
-          <div class="form-group">
-            <label>Bairro</label>
-            <select id="newNeighborhood">
-              <option value="Nova Betânia">Nova Betânia</option>
-              <option value="Alto de São Manoel">Alto de São Manoel</option>
-              <option value="Centro">Centro</option>
-              <option value="Abolição">Abolição</option>
-              <option value="Costa e Silva">Costa e Silva</option>
-            </select>
+
+          <div style="background:#F8FAFC; border:1px solid var(--border); border-radius:14px; padding:18px;">
+            <h4 style="color:var(--blue-royal); margin-bottom:12px; font-size:15px;">Parte 2 — Dados do Contratante</h4>
+            <div class="form-group">
+              <label>Nome Completo / Razão Social do Contratante</label>
+              <input type="text" id="admClientName" value="Marcos Vinícius Medeiros" oninput="updateAdminContractPreview()" />
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+              <div class="form-group">
+                <label>CPF ou CNPJ</label>
+                <input type="text" id="admClientDoc" value="048.321.654-09" oninput="updateAdminContractPreview()" />
+              </div>
+              <div class="form-group">
+                <label>RG / Estado Civil</label>
+                <input type="text" id="admClientRg" value="RG 2.984.110 RN • Casado" oninput="updateAdminContractPreview()" />
+              </div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+              <div class="form-group">
+                <label>WhatsApp / Telefone</label>
+                <input type="text" id="admClientPhone" value="(84) 99945-1122" oninput="updateAdminContractPreview()" />
+              </div>
+              <div class="form-group">
+                <label>E-mail do Contratante</label>
+                <input type="email" id="admClientEmail" value="marcos.medeiros@email.com" oninput="updateAdminContractPreview()" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Endereço Atual do Contratante</label>
+              <input type="text" id="admClientAddress" value="Rua João da Escóssia, 412, Nova Betânia, Mossoró/RN" oninput="updateAdminContractPreview()" />
+            </div>
           </div>
         </div>
-        <div class="form-group">
-          <label>Valor (R$)</label>
-          <input type="text" id="newPrice" value="R$ 890.000,00" />
+
+        <h4 style="color:var(--blue-navy); margin-bottom:8px;">Prévia do Contrato Pronto para Fechamento Online:</h4>
+        <div class="admin-contract-preview" id="adminContractPreview"></div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;">
+          <button class="btn-solid-primary" onclick="updateAdminContractPreview()">
+            Atualizar Dados na Minuta
+          </button>
+          <button class="btn-solid-success" onclick="issueAdminContractOnline()">
+            Gerar e Assinar Fechamento Online Agora
+          </button>
+          <button class="btn-solid-gold" onclick="copyContractLink()">
+            Copiar Link de Assinatura Online para o Cliente
+          </button>
         </div>
-        <button class="btn-solid-primary" style="width:100%;" onclick="publishPropertyDemo()">
-          Publicar Imóvel e Liberar Transmissão
-        </button>
+        <div id="adminContractStatus" style="display:none; margin-top:14px; background:#ECFDF5; border:1px solid #10B981; border-radius:12px; padding:14px; font-size:13px; color:#065F46;"></div>
       </div>
 
       <div class="panel-box">
-        <h3 style="color:var(--blue-navy); margin-bottom:10px;">2. Lista de Transmissão Imediata</h3>
+        <h3 style="color:var(--blue-navy); margin-bottom:10px;">Contratos Emitidos no Sistema</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Modalidade</th>
+                <th>Imóvel / Condomínio</th>
+                <th>Contratante</th>
+                <th>Status Online</th>
+              </tr>
+            </thead>
+            <tbody id="issuedContractsTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="admin-tab-content" id="admTabTransmissao">
+      <div class="panel-box" style="max-width:760px;">
+        <h3 style="color:var(--blue-navy); margin-bottom:8px;">Lista de Transmissão Automática para Clientes Cadastrados</h3>
+        <p style="font-size:13px; color:var(--muted); margin-bottom:14px;">Dispare novos imóveis ou imóveis em destaque via WhatsApp Oficial e E-mail para toda a sua base.</p>
         <div class="form-group">
-          <label>Selecionar Base de Clientes</label>
+          <label>Selecionar Imóvel para Divulgar</label>
+          <select id="broadcastPropSelect" onchange="updateBroadcastPreview()"></select>
+        </div>
+        <div class="form-group">
+          <label>Público da Transmissão</label>
           <select id="broadcastTarget">
             <option value="all">Todos os clientes cadastrados (1.248 clientes)</option>
             <option value="ai">Clientes compatíveis selecionados pela IA (96 clientes)</option>
@@ -916,7 +983,7 @@
         </div>
         <div style="background:#F8FAFC; border:1px solid var(--border); border-radius:12px; padding:12px; font-size:13px; margin-bottom:14px;">
           <strong>Prévia da Mensagem (WhatsApp Oficial + E-mail):</strong><br/>
-          <span id="broadcastPreview">Novidade na Imobiliária Mossoró Imóveis: Casa de Alto Padrão 3 Suítes em Nova Betânia por R$ 890.000,00. Clique para agendar visita ou fechar contrato digital.</span>
+          <span id="broadcastPreview"></span>
         </div>
         <button class="btn-solid-success" style="width:100%;" onclick="runBroadcast()">
           Disparar Lista de Transmissão Agora
@@ -933,7 +1000,6 @@
     </div>
   </section>
 
-  <!-- MODAL SENHA ADMIN -->
   <div class="modal-backdrop" id="adminAuthModal">
     <div class="modal" style="max-width:410px;">
       <button class="modal-close" onclick="closeModal('adminAuthModal')">×</button>
@@ -967,7 +1033,6 @@
     </div>
   </div>
 
-  <!-- MODAL LOGIN / CADASTRO -->
   <div class="modal-backdrop" id="loginModal">
     <div class="modal">
       <button class="modal-close" onclick="closeModal('loginModal')">×</button>
@@ -1005,7 +1070,6 @@
     </div>
   </div>
 
-  <!-- MODAL CONTRATO DIGITAL -->
   <div class="modal-backdrop" id="contractModal">
     <div class="modal" style="max-width:600px;">
       <button class="modal-close" onclick="closeModal('contractModal')">×</button>
@@ -1061,7 +1125,6 @@
     </div>
   </div>
 
-  <!-- CHATBOT INTERATIVO GUIADO -->
   <button class="chat-fab" onclick="toggleChat()" aria-label="Abrir Assistente Virtual">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01"/><path d="M12 10h.01"/><path d="M16 10h.01"/></svg>
   </button>
@@ -1084,9 +1147,7 @@
         <button onclick="toggleChat(false)" style="color:#fff; font-size:20px; font-weight:700;">×</button>
       </div>
     </div>
-
     <div class="chat-body" id="chatBody"></div>
-
     <div class="chat-footer">
       <input type="text" id="chatInput" placeholder="Digite aqui ou escolha uma opção..." onkeypress="if(event.key==='Enter') handleTypedChat()" />
       <button class="btn-send-circle" onclick="handleTypedChat()" aria-label="Enviar">
@@ -1096,40 +1157,41 @@
   </div>
 
   <footer>
-    <strong>Imobiliária Mossoró Imóveis</strong> • Plataforma Exclusiva • Venda, Aluguel, Busca Inteligente, Lista de Transmissão e Contrato Digital
+    <strong>Imobiliária Mossoró Imóveis</strong> • Plataforma Exclusiva • Venda, Aluguel, Arrendamento, Administração de Imóveis/Condomínios e Contrato Digital
   </footer>
 
   <script>
     const properties = [
-      { id: 1, purpose: "Venda", type: "Casa", furnished: "Sem mobília", title: "Casa de Alto Padrão", neighborhood: "Nova Betânia", price: "R$ 850.000,00", beds: 3, baths: 3, cars: 2, img: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=900&q=80" },
-      { id: 2, purpose: "Venda", type: "Casa", furnished: "Mobiliado", title: "Casa Moderna com Piscina", neighborhood: "Alto de São Manoel", price: "R$ 620.000,00", beds: 3, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1635108201018-94bbbfac4a79?auto=format&fit=crop&w=900&q=80" },
-      { id: 3, purpose: "Venda", type: "Apartamento", furnished: "Mobiliado", title: "Apartamento Completo", neighborhood: "Centro", price: "R$ 420.000,00", beds: 3, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1656646424580-25a25819d2ab?auto=format&fit=crop&w=900&q=80" },
-      { id: 4, purpose: "Aluguel", type: "Quitinete", furnished: "Mobiliado", title: "Quitinete Mobiliada Próxima à UERN", neighborhood: "Costa e Silva", price: "R$ 1.150,00 /mês", beds: 1, baths: 1, cars: 1, img: "https://images.unsplash.com/photo-1776348065117-02285a905b0b?auto=format&fit=crop&w=900&q=80" },
-      { id: 5, purpose: "Aluguel", type: "Apartamento", furnished: "Mobiliado", title: "Apartamento Decorado com Varanda", neighborhood: "Nova Betânia", price: "R$ 2.600,00 /mês", beds: 2, baths: 2, cars: 1, img: "https://images.unsplash.com/photo-1786325492193-bb05874e01b9?auto=format&fit=crop&w=900&q=80" },
-      { id: 6, purpose: "Aluguel", type: "Casa", furnished: "Sem mobília", title: "Casa Ampla em Rua Tranquila", neighborhood: "Abolição", price: "R$ 1.850,00 /mês", beds: 3, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1706855203772-c249b75fe016?auto=format&fit=crop&w=900&q=80" },
-      { id: 7, purpose: "Aluguel", type: "Quitinete", furnished: "Sem mobília", title: "Quitinete Prática e Segura", neighborhood: "Centro", price: "R$ 790,00 /mês", beds: 1, baths: 1, cars: 0, img: "https://images.unsplash.com/photo-1686100510464-6743b7486df0?auto=format&fit=crop&w=900&q=80" },
-      { id: 8, purpose: "Venda", type: "Apartamento", furnished: "Sem mobília", title: "Apartamento Residencial Novo", neighborhood: "Santo Antônio", price: "R$ 310.000,00", beds: 2, baths: 2, cars: 1, img: "https://images.unsplash.com/photo-1774708748724-149edbf7d137?auto=format&fit=crop&w=900&q=80" },
-      { id: 9, purpose: "Aluguel", type: "Apartamento", furnished: "Sem mobília", title: "Apartamento 3 Quartos Nascente", neighborhood: "Alto de São Manoel", price: "R$ 1.650,00 /mês", beds: 3, baths: 2, cars: 1, img: "https://images.unsplash.com/photo-1786281923869-d9a465d4c5f0?auto=format&fit=crop&w=900&q=80" },
-      { id: 10, purpose: "Venda", type: "Casa", furnished: "Sem mobília", title: "Casa Nova Pronta para Financiar", neighborhood: "Planalto 13 de Maio", price: "R$ 295.000,00", beds: 2, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1633109920432-4be4a0beae4b?auto=format&fit=crop&w=900&q=80" },
-      { id: 11, purpose: "Aluguel", type: "Casa", furnished: "Mobiliado", title: "Casa Mobiliada em Condomínio", neighborhood: "Nova Betânia", price: "R$ 4.200,00 /mês", beds: 3, baths: 3, cars: 2, img: "https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?auto=format&fit=crop&w=900&q=80" },
-      { id: 12, purpose: "Venda", type: "Quitinete", furnished: "Mobiliado", title: "Studio Investidor Alto Retorno", neighborhood: "Centro", price: "R$ 195.000,00", beds: 1, baths: 1, cars: 1, img: "https://images.unsplash.com/photo-1741559935512-3b018321e35f?auto=format&fit=crop&w=900&q=80" }
+      { id: 1, featured: true, clicks: 342, purpose: "Venda", type: "Casa", furnished: "Sem mobília", title: "Casa de Alto Padrão", neighborhood: "Nova Betânia", price: "R$ 850.000,00", beds: 3, baths: 3, cars: 2, img: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=900&q=80" },
+      { id: 2, featured: true, clicks: 289, purpose: "Venda", type: "Casa", furnished: "Mobiliado", title: "Casa Moderna com Piscina", neighborhood: "Alto de São Manoel", price: "R$ 620.000,00", beds: 3, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1635108201018-94bbbfac4a79?auto=format&fit=crop&w=900&q=80" },
+      { id: 3, featured: false, clicks: 174, purpose: "Venda", type: "Apartamento", furnished: "Mobiliado", title: "Apartamento Completo", neighborhood: "Centro", price: "R$ 420.000,00", beds: 3, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1656646424580-25a25819d2ab?auto=format&fit=crop&w=900&q=80" },
+      { id: 4, featured: false, clicks: 215, purpose: "Aluguel", type: "Quitinete", furnished: "Mobiliado", title: "Quitinete Mobiliada Próxima à UERN", neighborhood: "Costa e Silva", price: "R$ 1.150,00 /mês", beds: 1, baths: 1, cars: 1, img: "https://images.unsplash.com/photo-1776348065117-02285a905b0b?auto=format&fit=crop&w=900&q=80" },
+      { id: 5, featured: true, clicks: 263, purpose: "Aluguel", type: "Apartamento", furnished: "Mobiliado", title: "Apartamento Decorado com Varanda", neighborhood: "Nova Betânia", price: "R$ 2.600,00 /mês", beds: 2, baths: 2, cars: 1, img: "https://images.unsplash.com/photo-1786325492193-bb05874e01b9?auto=format&fit=crop&w=900&q=80" },
+      { id: 6, featured: false, clicks: 118, purpose: "Aluguel", type: "Casa", furnished: "Sem mobília", title: "Casa Ampla em Rua Tranquila", neighborhood: "Abolição", price: "R$ 1.850,00 /mês", beds: 3, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1706855203772-c249b75fe016?auto=format&fit=crop&w=900&q=80" },
+      { id: 7, featured: false, clicks: 94, purpose: "Aluguel", type: "Quitinete", furnished: "Sem mobília", title: "Quitinete Prática e Segura", neighborhood: "Centro", price: "R$ 790,00 /mês", beds: 1, baths: 1, cars: 0, img: "https://images.unsplash.com/photo-1686100510464-6743b7486df0?auto=format&fit=crop&w=900&q=80" },
+      { id: 8, featured: false, clicks: 82, purpose: "Venda", type: "Apartamento", furnished: "Sem mobília", title: "Apartamento Residencial Novo", neighborhood: "Santo Antônio", price: "R$ 310.000,00", beds: 2, baths: 2, cars: 1, img: "https://images.unsplash.com/photo-1774708748724-149edbf7d137?auto=format&fit=crop&w=900&q=80" },
+      { id: 9, featured: false, clicks: 76, purpose: "Aluguel", type: "Apartamento", furnished: "Sem mobília", title: "Apartamento 3 Quartos Nascente", neighborhood: "Alto de São Manoel", price: "R$ 1.650,00 /mês", beds: 3, baths: 2, cars: 1, img: "https://images.unsplash.com/photo-1786281923869-d9a465d4c5f0?auto=format&fit=crop&w=900&q=80" },
+      { id: 10, featured: false, clicks: 68, purpose: "Venda", type: "Casa", furnished: "Sem mobília", title: "Casa Nova Pronta para Financiar", neighborhood: "Planalto 13 de Maio", price: "R$ 295.000,00", beds: 2, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1633109920432-4be4a0beae4b?auto=format&fit=crop&w=900&q=80" },
+      { id: 11, featured: false, clicks: 64, purpose: "Aluguel", type: "Casa", furnished: "Mobiliado", title: "Casa Mobiliada em Condomínio", neighborhood: "Nova Betânia", price: "R$ 4.200,00 /mês", beds: 3, baths: 3, cars: 2, img: "https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?auto=format&fit=crop&w=900&q=80" },
+      { id: 12, featured: false, clicks: 57, purpose: "Venda", type: "Quitinete", furnished: "Mobiliado", title: "Studio Investidor Alto Retorno", neighborhood: "Centro", price: "R$ 195.000,00", beds: 1, baths: 1, cars: 1, img: "https://images.unsplash.com/photo-1741559935512-3b018321e35f?auto=format&fit=crop&w=900&q=80" }
+    ];
+
+    const issuedContracts = [
+      { type: "Contrato de Aluguel", prop: "Apartamento Decorado com Varanda (Nova Betânia)", client: "Juliana Costa", status: "Assinado Online" },
+      { type: "Contrato de Compra e Venda", prop: "Casa de Alto Padrão (Nova Betânia)", client: "Roberto Alencar", status: "Aguardando Assinatura" },
+      { type: "Adm. de Imóveis e Condomínios", prop: "Condomínio Residencial West Garden (24 unid.)", client: "Síndico Antônio Lima", status: "Ativo" }
     ];
 
     let currentPurpose = "Todos";
     let isAdminUnlocked = false;
     let selectedProperty = properties[0];
-    let lastChatTopic = "Atendimento Geral";
+    let contractClicksCount = 146;
+    let currentAdminContractType = "aluguel";
+    let lastChatTopic = "Atendimento Inicial";
 
-    function renderProperties(list) {
-      const grid = document.getElementById("propertyGrid");
-      document.getElementById("resultCounter").innerText = `${list.length} imóvel(is) encontrado(s)`;
-      if (!list.length) {
-        grid.innerHTML = `<div style="grid-column:1/-1;background:#fff;border:1px dashed #CBD5E1;border-radius:16px;padding:36px;text-align:center;"><strong>Nenhum imóvel encontrado com essa combinação.</strong><br/><button class="btn-solid-primary" style="margin-top:12px;" onclick="resetFilters()">Mostrar Todos os Imóveis</button></div>`;
-        return;
-      }
-
-      grid.innerHTML = list.map(p => `
-        <div class="card">
+    function buildCardHtml(p) {
+      return `
+        <div class="card ${p.featured ? 'is-featured' : ''}" onclick="registerPropertyClick(${p.id})">
           <div class="card-thumb">
             <div class="card-badges">
               <div class="badge-group">
@@ -1142,7 +1204,7 @@
                   Assinatura Online
                 </span>
               </div>
-              <button class="btn-fav" onclick="this.classList.toggle('liked')" aria-label="Favoritar">
+              <button class="btn-fav" onclick="event.stopPropagation(); this.classList.toggle('liked'); registerPropertyClick(${p.id});" aria-label="Favoritar">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2.2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
               </button>
             </div>
@@ -1150,7 +1212,8 @@
           </div>
           <div class="card-body">
             <div class="card-subtags">
-              <span class="subtag ${p.purpose === 'Venda' ? 'subtag-venda' : 'subtag-aluguel'}">${p.purpose === 'Venda' ? 'Venda' : 'Aluguel'}</span>
+              ${p.featured ? '<span class="subtag subtag-destaque"><svg width="10" height="10" viewBox="0 0 24 24" fill="#0B2545"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Em Destaque</span>' : ''}
+              <span class="subtag ${p.purpose === 'Venda' ? 'subtag-venda' : 'subtag-aluguel'}">${p.purpose}</span>
               <span class="subtag ${p.furnished === 'Mobiliado' ? 'subtag-mob' : 'subtag-sem'}">${p.furnished}</span>
               <span class="subtag subtag-sem">${p.type}</span>
             </div>
@@ -1166,11 +1229,91 @@
                 <span class="spec-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.7 3 4 3.7 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/><line x1="2" y1="12" x2="22" y2="12"/></svg>${p.baths}</span>
                 <span class="spec-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9L18 10l-2-4H8L6 10l-2.5 1.1C2.7 11.3 2 12.1 2 13v3c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>${p.cars}</span>
               </div>
-              <button class="btn-contract-sm" onclick="openContractModal(${p.id})">Fechar Online</button>
+              <button class="btn-contract-sm" onclick="event.stopPropagation(); openContractModal(${p.id});">Fechar Online</button>
             </div>
           </div>
         </div>
+      `;
+    }
+
+    function renderFeatured() {
+      const list = properties.filter(p => p.featured);
+      const el = document.getElementById("featuredGrid");
+      if (!list.length) {
+        el.innerHTML = `<div style="grid-column:1/-1;font-size:13px;color:var(--muted);">Nenhum imóvel marcado em destaque no momento. Ative no Painel Administrativo.</div>`;
+        return;
+      }
+      el.innerHTML = list.map(p => buildCardHtml(p)).join("");
+    }
+
+    function renderProperties(list) {
+      const grid = document.getElementById("propertyGrid");
+      document.getElementById("resultCounter").innerText = `${list.length} imóvel(is) encontrado(s)`;
+      if (!list.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;background:#fff;border:1px dashed #CBD5E1;border-radius:16px;padding:36px;text-align:center;"><strong>Nenhum imóvel encontrado com essa combinação.</strong><br/><button class="btn-solid-primary" style="margin-top:12px;" onclick="resetFilters()">Mostrar Todos os Imóveis</button></div>`;
+        return;
+      }
+      grid.innerHTML = list.map(p => buildCardHtml(p)).join("");
+    }
+
+    function registerPropertyClick(id) {
+      const prop = properties.find(p => p.id === id);
+      if (prop) {
+        prop.clicks += 1;
+        refreshAdminMetrics();
+      }
+    }
+
+    function refreshAdminMetrics() {
+      const totalClicks = properties.reduce((acc, p) => acc + p.clicks, 0);
+      const featuredCount = properties.filter(p => p.featured).length;
+      document.getElementById("kpiTotalClicks").innerText = totalClicks.toLocaleString("pt-BR");
+      document.getElementById("kpiContractClicks").innerText = contractClicksCount.toLocaleString("pt-BR");
+      document.getElementById("kpiFeaturedCount").innerText = featuredCount;
+      document.getElementById("kpiContractsIssued").innerText = issuedContracts.length + 15;
+      renderAdminPropertiesTable();
+      populatePropertySelects();
+    }
+
+    function renderAdminPropertiesTable() {
+      const sorted = [...properties].sort((a, b) => b.clicks - a.clicks);
+      document.getElementById("adminPropertiesTable").innerHTML = sorted.map(p => `
+        <tr>
+          <td><strong>${p.title}</strong><br/><span style="font-size:11px;color:var(--muted);">${p.purpose} • ${p.neighborhood} • ${p.price}</span></td>
+          <td><strong>${p.clicks}</strong> cliques</td>
+          <td>
+            <button class="toggle-destaque ${p.featured ? 'on' : 'off'}" onclick="toggleFeatured(${p.id})">
+              ${p.featured ? 'Em Destaque (Sim)' : 'Colocar em Destaque'}
+            </button>
+          </td>
+        </tr>
       `).join("");
+    }
+
+    function toggleFeatured(id) {
+      const p = properties.find(x => x.id === id);
+      if (!p) return;
+      p.featured = !p.featured;
+      renderFeatured();
+      applyFilters();
+      refreshAdminMetrics();
+    }
+
+    function populatePropertySelects() {
+      const opts = properties.map(p => `<option value="${p.id}">${p.title} (${p.purpose} • ${p.neighborhood} — ${p.price})</option>`).join("");
+      const selContract = document.getElementById("admContractPropSelect");
+      const selBroad = document.getElementById("broadcastPropSelect");
+      if (selContract) {
+        const prev = selContract.value;
+        selContract.innerHTML = opts + `<option value="custom">Outro imóvel / Condomínio (preencher manual)</option>`;
+        if (prev) selContract.value = prev;
+      }
+      if (selBroad) {
+        const prevB = selBroad.value;
+        selBroad.innerHTML = opts;
+        if (prevB) selBroad.value = prevB;
+      }
+      updateBroadcastPreview();
     }
 
     function setPurpose(purpose) {
@@ -1220,7 +1363,15 @@
     function switchView(view) {
       document.getElementById("siteView").style.display = view === "admin" ? "none" : "block";
       document.getElementById("adminView").classList.toggle("active", view === "admin");
+      if (view === "admin") refreshAdminMetrics();
       window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function switchAdminTab(tab) {
+      ["imoveis", "contratos", "transmissao"].forEach(t => {
+        document.getElementById("admTab" + t.charAt(0).toUpperCase() + t.slice(1)).classList.toggle("active", t === tab);
+        document.getElementById("admBtn" + t.charAt(0).toUpperCase() + t.slice(1)).classList.toggle("active", t === tab);
+      });
     }
 
     function requestAdminAccess() {
@@ -1259,7 +1410,152 @@
       completeLogin(name);
     }
 
+    function selectAdminContractType(type) {
+      currentAdminContractType = type;
+      const mapIds = {
+        aluguel: "ctCardAluguel",
+        compra: "ctCardCompra",
+        arrendamento: "ctCardArrendamento",
+        administracao: "ctCardAdministracao"
+      };
+      Object.values(mapIds).forEach(id => document.getElementById(id).classList.remove("active"));
+      document.getElementById(mapIds[type]).classList.add("active");
+      document.getElementById("adminContractStatus").style.display = "none";
+
+      if (type === "aluguel") {
+        document.getElementById("lblPropTitle").innerText = "Descrição do Imóvel Locado";
+        document.getElementById("lblPropValue").innerText = "Valor Mensal do Aluguel";
+        document.getElementById("lblPropExtra").innerText = "Prazo e Garantia Locatícia";
+        document.getElementById("admPropExtra").value = "Prazo 30 meses • Caução de 2 aluguéis";
+      } else if (type === "compra") {
+        document.getElementById("lblPropTitle").innerText = "Descrição do Imóvel Objeto da Venda";
+        document.getElementById("lblPropValue").innerText = "Valor Total de Compra e Venda";
+        document.getElementById("lblPropExtra").innerText = "Forma de Pagamento e Sinal";
+        document.getElementById("admPropExtra").value = "Sinal de R$ 50.000 via Pix + Financiamento Bancário";
+      } else if (type === "arrendamento") {
+        document.getElementById("lblPropTitle").innerText = "Imóvel / Galpão / Área Arrendada";
+        document.getElementById("lblPropValue").innerText = "Valor do Arrendamento";
+        document.getElementById("lblPropExtra").innerText = "Finalidade e Prazo de Arrendamento";
+        document.getElementById("admPropExtra").value = "Uso comercial/produtivo • Prazo 60 meses";
+      } else if (type === "administracao") {
+        document.getElementById("lblPropTitle").innerText = "Imóvel ou Nome do Condomínio Administrado";
+        document.getElementById("lblPropValue").innerText = "Taxa de Administração";
+        document.getElementById("lblPropExtra").innerText = "Escopo dos Serviços";
+        document.getElementById("admPropDesc").value = "Condomínio Residencial West Garden (24 unidades)";
+        document.getElementById("admPropAddress").value = "Av. João da Escóssia, Nova Betânia - Mossoró/RN";
+        document.getElementById("admPropReg").value = "CNPJ Condomínio 12.345.678/0001-90";
+        document.getElementById("admPropValue").value = "8% sobre arrecadação / R$ 1.800,00 mês";
+        document.getElementById("admPropExtra").value = "Cobrança, boletos, vistoria, manutenção e prestação de contas";
+        updateAdminContractPreview();
+        return;
+      }
+      fillAdminContractFromProperty();
+    }
+
+    function fillAdminContractFromProperty() {
+      const val = document.getElementById("admContractPropSelect").value;
+      if (val === "custom") {
+        document.getElementById("admPropDesc").value = "";
+        document.getElementById("admPropAddress").value = "";
+        document.getElementById("admPropValue").value = "";
+      } else {
+        const p = properties.find(x => String(x.id) === String(val)) || properties[0];
+        document.getElementById("admPropDesc").value = `${p.title} (${p.type} • ${p.furnished})`;
+        document.getElementById("admPropAddress").value = `Bairro ${p.neighborhood} — Mossoró/RN`;
+        document.getElementById("admPropValue").value = p.price;
+      }
+      updateAdminContractPreview();
+    }
+
+    function updateAdminContractPreview() {
+      const propDesc = document.getElementById("admPropDesc").value || "[Imóvel não informado]";
+      const propAddr = document.getElementById("admPropAddress").value || "Mossoró/RN";
+      const propReg = document.getElementById("admPropReg").value;
+      const propVal = document.getElementById("admPropValue").value;
+      const propExtra = document.getElementById("admPropExtra").value;
+
+      const cName = document.getElementById("admClientName").value;
+      const cDoc = document.getElementById("admClientDoc").value;
+      const cRg = document.getElementById("admClientRg").value;
+      const cPhone = document.getElementById("admClientPhone").value;
+      const cEmail = document.getElementById("admClientEmail").value;
+      const cAddr = document.getElementById("admClientAddress").value;
+
+      let title = "";
+      let roleLabel = "";
+      let clause = "";
+
+      if (currentAdminContractType === "aluguel") {
+        title = "CONTRATO PARTICULAR DE LOCAÇÃO DE IMÓVEL (ALUGUEL)";
+        roleLabel = "LOCATÁRIO(A) / CONTRATANTE";
+        clause = `<strong>CLÁUSULA 1ª (OBJETO):</strong> O presente instrumento tem por objeto a locação do imóvel <strong>${propDesc}</strong>, localizado em ${propAddr} (${propReg}).<br/><strong>CLÁUSULA 2ª (ALUGUEL E GARANTIA):</strong> O valor mensal ajustado é de <strong>${propVal}</strong>, sob as condições: ${propExtra}. A entrega das chaves fica vinculada à vistoria digital e assinatura eletrônica.`;
+      } else if (currentAdminContractType === "compra") {
+        title = "INSTRUMENTO PARTICULAR DE PROMESSA DE COMPRA E VENDA";
+        roleLabel = "COMPRADOR(A) / CONTRATANTE";
+        clause = `<strong>CLÁUSULA 1ª (OBJETO):</strong> O Vendedor promete vender ao Contratante o imóvel <strong>${propDesc}</strong>, situado em ${propAddr} (${propReg}), livre de ônus.<br/><strong>CLÁUSULA 2ª (PREÇO E PAGAMENTO):</strong> O preço total ajustado é de <strong>${propVal}</strong>, nas condições: ${propExtra}. O sinal confirma a reserva imediata do imóvel.`;
+      } else if (currentAdminContractType === "arrendamento") {
+        title = "CONTRATO PARTICULAR DE ARRENDAMENTO IMOBILIÁRIO";
+        roleLabel = "ARRENDATÁRIO(A) / CONTRATANTE";
+        clause = `<strong>CLÁUSULA 1ª (OBJETO):</strong> O Arrendador cede ao Arrendatário o uso e fruição do imóvel/área <strong>${propDesc}</strong>, localizado em ${propAddr} (${propReg}).<br/><strong>CLÁUSULA 2ª (RETRIBUIÇÃO E PRAZO):</strong> Fica estipulado o valor de <strong>${propVal}</strong>, sob regime: ${propExtra}, respeitadas as normas de conservação e devolução.`;
+      } else {
+        title = "CONTRATO DE ADMINISTRAÇÃO DE IMÓVEIS E CONDOMÍNIOS";
+        roleLabel = "CONTRATANTE (PROPRIETÁRIO / SÍNDICO)";
+        clause = `<strong>CLÁUSULA 1ª (OBJETO):</strong> O Contratante outorga à <strong>IMOBILIÁRIA MOSSORÓ IMÓVEIS</strong> a administração integral de <strong>${propDesc}</strong>, situado em ${propAddr} (${propReg}).<br/><strong>CLÁUSULA 2ª (SERVIÇOS E REMUNERAÇÃO):</strong> Os serviços abrangem ${propExtra}, mediante remuneração de <strong>${propVal}</strong>, com prestação de contas mensal no Portal do Cliente.`;
+      }
+
+      document.getElementById("adminContractPreview").innerHTML = `
+        <div style="text-align:center; font-weight:900; color:#0B2545; margin-bottom:12px;">${title}</div>
+        <strong>CONTRATADA / INTERMEDIADORA:</strong> IMOBILIÁRIA MOSSORÓ IMÓVEIS LTDA, Mossoró/RN.<br/>
+        <strong>${roleLabel}:</strong> ${cName}, CPF/CNPJ ${cDoc}, ${cRg}, residente/sediado em ${cAddr}, WhatsApp ${cPhone}, e-mail ${cEmail}.<br/><br/>
+        ${clause}<br/><br/>
+        <strong>CLÁUSULA FINAL (FECHAMENTO ONLINE):</strong> As partes reconhecem a plena validade jurídica deste contrato mediante assinatura eletrônica avançada (Lei nº 14.063/2020 e MP 2.200-2/2001), com registro de IP, data, hora e autenticação por código.
+      `;
+    }
+
+    function issueAdminContractOnline() {
+      const names = {
+        aluguel: "Contrato de Aluguel",
+        compra: "Contrato de Compra e Venda",
+        arrendamento: "Contrato de Arrendamento",
+        administracao: "Adm. de Imóveis e Condomínios"
+      };
+      const propDesc = document.getElementById("admPropDesc").value;
+      const client = document.getElementById("admClientName").value;
+      issuedContracts.unshift({
+        type: names[currentAdminContractType],
+        prop: propDesc,
+        client,
+        status: "Fechado e Assinado Online"
+      });
+      renderIssuedContractsTable();
+      refreshAdminMetrics();
+
+      const st = document.getElementById("adminContractStatus");
+      st.style.display = "block";
+      st.innerHTML = `<strong>${names[currentAdminContractType]} gerado e assinado online com sucesso!</strong><br/>Contratante: <strong>${client}</strong> • Imóvel: ${propDesc}. Código de auditoria: <code>MI-${Math.floor(100000 + Math.random() * 900000)}</code>`;
+    }
+
+    function copyContractLink() {
+      const client = document.getElementById("admClientName").value;
+      const st = document.getElementById("adminContractStatus");
+      st.style.display = "block";
+      st.innerHTML = `<strong>Link de Fechamento Online pronto para enviar no WhatsApp de ${client}:</strong><br/><code>https://mossoroimoveis.com.br/assinar/MI-${Math.floor(100000 + Math.random() * 900000)}</code>`;
+    }
+
+    function renderIssuedContractsTable() {
+      document.getElementById("issuedContractsTable").innerHTML = issuedContracts.map(c => `
+        <tr>
+          <td><strong>${c.type}</strong></td>
+          <td>${c.prop}</td>
+          <td>${c.client}</td>
+          <td><span class="subtag subtag-mob">${c.status}</span></td>
+        </tr>
+      `).join("");
+    }
+
     function openContractModal(id) {
+      contractClicksCount += 1;
+      registerPropertyClick(id);
       selectedProperty = properties.find(p => p.id === id) || properties[0];
       document.getElementById("contractPropTitle").innerText = `${selectedProperty.title} (${selectedProperty.purpose}) — ${selectedProperty.neighborhood} (${selectedProperty.price})`;
       document.getElementById("propOffer").value = selectedProperty.purpose === "Aluguel" ? `${selectedProperty.price} (Contrato 30 meses • Caução digital)` : `${selectedProperty.price} (Entrada + Financiamento)`;
@@ -1294,6 +1590,14 @@
       document.getElementById("signPending").style.display = "none";
       document.getElementById("signDone").style.display = "block";
       document.getElementById("st4").classList.add("done");
+      issuedContracts.unshift({
+        type: selectedProperty.purpose === "Aluguel" ? "Contrato de Aluguel" : "Contrato de Compra e Venda",
+        prop: `${selectedProperty.title} (${selectedProperty.neighborhood})`,
+        client: document.getElementById("propBuyer").value,
+        status: "Assinado Online"
+      });
+      renderIssuedContractsTable();
+      refreshAdminMetrics();
     }
 
     function publishPropertyDemo() {
@@ -1303,15 +1607,24 @@
       const furnished = document.getElementById("newFurnished").value;
       const neigh = document.getElementById("newNeighborhood").value;
       const price = document.getElementById("newPrice").value;
+      const featured = document.getElementById("newFeatured").checked;
 
       properties.unshift({
-        id: Date.now(), purpose, type, furnished, title, neighborhood: neigh, price,
+        id: Date.now(), featured, clicks: 1, purpose, type, furnished, title, neighborhood: neigh, price,
         beds: type === "Quitinete" ? 1 : 3, baths: type === "Quitinete" ? 1 : 2, cars: type === "Quitinete" ? 1 : 2,
         img: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=900&q=80"
       });
-      renderProperties(properties);
-      document.getElementById("broadcastPreview").innerText = `Novidade na Imobiliária Mossoró Imóveis: ${title} (${purpose} • ${furnished}) em ${neigh} por ${price}. Clique para agendar visita ou fechar contrato digital.`;
-      alert("Imóvel publicado no site! Agora você pode disparar a Lista de Transmissão ao lado.");
+      renderFeatured();
+      applyFilters();
+      refreshAdminMetrics();
+      alert("Imóvel publicado com sucesso! Veja na lista ao lado ou vá para a aba Lista de Transmissão para divulgar.");
+    }
+
+    function updateBroadcastPreview() {
+      const sel = document.getElementById("broadcastPropSelect");
+      if (!sel || !sel.value) return;
+      const p = properties.find(x => String(x.id) === String(sel.value)) || properties[0];
+      document.getElementById("broadcastPreview").innerText = `Novidade na Imobiliária Mossoró Imóveis: ${p.title} (${p.purpose} • ${p.furnished}) em ${p.neighborhood} por ${p.price}. Clique para agendar visita ou fechar contrato digital.`;
     }
 
     function runBroadcast() {
@@ -1330,14 +1643,11 @@
         if (p >= 100) {
           clearInterval(t);
           document.getElementById("broadcastLabel").innerText = "Transmissão concluída";
-          metrics.innerText = `Enviado para ${total} clientes via WhatsApp Oficial e E-mail.`;
+          metrics.innerText = `Disparado para ${total} clientes via WhatsApp Oficial e E-mail.`;
         }
       }, 280);
     }
 
-    /* ======================================================
-       MOTOR DO CHATBOT GUIADO (ALUGAR, VENDER, COMPRAR, ANUNCIAR + CONSULTOR)
-       ====================================================== */
     function toggleChat(force) {
       const w = document.getElementById("chatWidget");
       if (typeof force === "boolean") w.classList.toggle("open", force);
@@ -1402,9 +1712,8 @@
               <ul>
                 <li><strong>1. Escolha:</strong> Filtre casas, apartamentos ou studios no site;</li>
                 <li><strong>2. Visita e Crédito:</strong> Agendamos a visita e simulamos financiamento ou FGTS;</li>
-                <li><strong>3. Fechamento Digital:</strong> Proposta formal, conferência de matrícula e <strong>Contrato de Compra e Venda com Assinatura Online</strong>.</li>
+                <li><strong>3. Fechamento Digital:</strong> Proposta formal e <strong>Contrato de Compra e Venda com Assinatura Online</strong>.</li>
               </ul>
-              Qual etapa você quer acessar agora?
             </div>
             <div class="chat-options-stack">
               <button class="chat-opt-btn" onclick="chatSubAction('ver_venda')">Ver imóveis à venda na tela agora</button>
@@ -1423,12 +1732,10 @@
             <div class="msg bot">
               <strong>Procedimento para Alugar com rapidez:</strong>
               <ul>
-                <li><strong>1. Seleção:</strong> Temos casas, apartamentos e quitinetes (mobiliados ou sem mobília);</li>
-                <li><strong>2. Visita:</strong> Conheça o imóvel presencialmente ou por vídeo;</li>
-                <li><strong>3. Cadastro e Garantia:</strong> Aprovação rápida por caução ou fiador;</li>
-                <li><strong>4. Contrato Online:</strong> Assinatura digital do Contrato de Locação e entrega das chaves.</li>
+                <li><strong>1. Seleção:</strong> Casas, apartamentos e quitinetes (mobiliados ou sem mobília);</li>
+                <li><strong>2. Visita e Garantia:</strong> Aprovação rápida por caução ou fiador;</li>
+                <li><strong>3. Contrato Online:</strong> Assinatura digital do Contrato de Locação e entrega das chaves.</li>
               </ul>
-              Como deseja prosseguir?
             </div>
             <div class="chat-options-stack">
               <button class="chat-opt-btn" onclick="chatSubAction('ver_aluguel')">Ver imóveis disponíveis para alugar</button>
@@ -1447,12 +1754,11 @@
             <div class="msg bot">
               <strong>Como funciona a Venda do seu imóvel conosco:</strong>
               <ul>
-                <li><strong>1. Avaliação Real:</strong> Estimamos o valor justo pelo metro quadrado em Mossoró;</li>
+                <li><strong>1. Avaliação Real:</strong> Estimamos o valor justo em Mossoró;</li>
                 <li><strong>2. Segurança Jurídica:</strong> Conferimos matrícula, IPTU e certidões;</li>
-                <li><strong>3. Lista de Transmissão:</strong> Enviamos seu imóvel na hora para compradores já cadastrados;</li>
-                <li><strong>4. Contrato Digital:</strong> Negociação formalizada com assinatura eletrônica.</li>
+                <li><strong>3. Lista de Transmissão:</strong> Enviamos na hora para compradores cadastrados;</li>
+                <li><strong>4. Contrato Digital:</strong> Fechamento com assinatura eletrônica.</li>
               </ul>
-              Deseja ver os documentos necessários ou falar com o avaliador?
             </div>
             <div class="chat-options-stack">
               <button class="chat-opt-btn" onclick="chatSubAction('docs_venda')">Quais documentos do imóvel preciso?</button>
@@ -1470,12 +1776,11 @@
             <div class="msg bot">
               <strong>Procedimento para Anunciar na Mossoró Imóveis:</strong>
               <ul>
-                <li><strong>1. Captação:</strong> Registro de fotos profissionais e ficha técnica completa;</li>
-                <li><strong>2. Divulgação Total:</strong> Publicação no nosso site exclusivo e principais portais;</li>
-                <li><strong>3. Disparo Direto:</strong> Alerta automático via Lista de Transmissão (WhatsApp e E-mail) para clientes compatíveis;</li>
-                <li><strong>4. Gestão Completa:</strong> Triagem de interessados, visitas acompanhadas e contrato digital.</li>
+                <li><strong>1. Captação:</strong> Registro de fotos e ficha técnica completa;</li>
+                <li><strong>2. Divulgação Total:</strong> Publicação no site e grandes portais;</li>
+                <li><strong>3. Disparo Direto:</strong> Alerta via Lista de Transmissão para clientes compatíveis;</li>
+                <li><strong>4. Administração:</strong> Visitas, triagem e contrato digital.</li>
               </ul>
-              Você quer anunciar para venda ou para aluguel?
             </div>
             <div class="chat-options-stack">
               <button class="chat-opt-btn" onclick="chatSubAction('anunciar_venda')">Anunciar para VENDA</button>
@@ -1509,36 +1814,36 @@
           switchView("site");
           setPurpose("Venda");
           document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" });
-          answer = "Pronto! Filtrei no site todos os imóveis disponíveis para <strong>Compra</strong>. Se quiser simular parcelas ou visitar algum específico, nosso consultor assume daqui.";
+          answer = "Pronto! Filtrei no site todos os imóveis disponíveis para <strong>Compra</strong>. Se quiser simular parcelas ou visitar algum específico, fale com nosso consultor.";
         } else if (action === "ver_aluguel") {
           switchView("site");
           setPurpose("Aluguel");
           document.getElementById("catalogo").scrollIntoView({ behavior: "smooth" });
-          answer = "Listei no site todas as opções para <strong>Aluguel</strong> (casas, apartamentos e quitinetes, mobiliados ou sem mobília). Se desejar agendar visita ou consultar disponibilidade imediata, fale com nosso consultor.";
+          answer = "Listei todas as opções para <strong>Aluguel</strong> (casas, apartamentos e quitinetes). Para agendar visita, fale com nosso consultor.";
         } else if (action === "financiamento") {
           lastChatTopic = "Comprar — Financiamento e FGTS";
-          answer = "<strong>Financiamento Bancário e FGTS:</strong><br/>• Entrada média a partir de 20% do valor do imóvel;<br/>• Possibilidade de usar o saldo do FGTS como entrada ou amortização;<br/>• Analisamos seu crédito junto aos principais bancos sem custo.<br/><br/>Para calcular sua parcela exata com sua renda atual, encaminhamos para nosso consultor especialista.";
+          answer = "<strong>Financiamento e FGTS:</strong> Entrada média a partir de 20%, possibilidade de usar FGTS e análise de crédito sem custo. Para calcular sua parcela exata, encaminhamos ao consultor.";
         } else if (action === "docs_compra") {
           lastChatTopic = "Comprar — Documentação";
-          answer = "<strong>Documentos básicos para Compra:</strong><br/>• RG/CNH e CPF (e do cônjuge, se casado);<br/>• Certidão de nascimento ou casamento;<br/>• Comprovante de residência atualizado;<br/>• Comprovante de renda (caso haja financiamento).<br/><br/>Ficou alguma dúvida específica sobre certidões ou matrícula? Fale direto com nosso consultor.";
+          answer = "<strong>Documentos para Compra:</strong> RG/CNH, CPF, certidão de estado civil, comprovante de endereço e comprovante de renda.";
         } else if (action === "garantias") {
           lastChatTopic = "Alugar — Garantias Locatícias";
-          answer = "<strong>Garantias aceitas na locação:</strong><br/>• <strong>Caução:</strong> Depósito garantia que fica protegido em conta e é devolvido ao fim do contrato conforme vistoria;<br/>• <strong>Fiador:</strong> Pessoa com imóvel quitado e renda compatível;<br/>• <strong>Seguro Fiança:</strong> Aprovação ágil sem precisar de fiador.<br/><br/>Para confirmar qual garantia o proprietário do imóvel escolhido aceita, fale com nosso consultor.";
+          answer = "<strong>Garantias na Locação:</strong> Aceitamos Caução, Fiador ou Seguro Fiança. Fale com o consultor para confirmar a opção do imóvel escolhido.";
         } else if (action === "docs_aluguel") {
           lastChatTopic = "Alugar — Documentação";
-          answer = "<strong>Documentos para Alugar:</strong><br/>• RG/CNH e CPF;<br/>• Comprovante de renda (3 últimos contracheques, extratos ou IR);<br/>• Comprovante de endereço atual.<br/><br/>Para enviar seus documentos ou tirar dúvidas sobre aprovação cadastral, conecte-se com nosso consultor.";
+          answer = "<strong>Documentos para Alugar:</strong> RG/CNH, CPF, comprovante de renda (3 últimos meses) e comprovante de endereço.";
         } else if (action === "docs_venda") {
           lastChatTopic = "Vender — Documentação do Imóvel";
-          answer = "<strong>Documentos principais para Venda:</strong><br/>• Matrícula atualizada do imóvel (Registro de Imóveis);<br/>• Carnê de IPTU e certidão negativa de débitos municipais;<br/>• RG/CPF do(s) proprietário(s).<br/><br/>Se o imóvel ainda estiver financiado ou em inventário, nosso consultor orienta passo a passo como regularizar.";
+          answer = "<strong>Documentos para Venda:</strong> Matrícula atualizada do imóvel, IPTU, certidões negativas e documentos pessoais dos proprietários.";
         } else if (action === "avaliacao") {
           lastChatTopic = "Vender — Avaliação e Comissão";
-          answer = "Nossa equipe faz uma <strong>avaliação presencial gratuita</strong> comparando imóveis vendidos na mesma região em Mossoró para definir o preço ideal de venda rápida, com transparência total sobre a taxa de corretagem em contrato.";
+          answer = "Realizamos <strong>avaliação presencial gratuita</strong> com base no valor real de mercado em Mossoró e contrato transparente de intermediação.";
         } else if (action === "anunciar_venda") {
           lastChatTopic = "Anunciar para Venda";
-          answer = "Ótimo! Para anunciar seu imóvel para <strong>Venda</strong>, precisamos apenas agendar a visita de captação para fotos, conferência de metragem e assinatura da autorização de anúncio.";
+          answer = "Para anunciar para <strong>Venda</strong>, agendamos a captação de fotos, metragem e autorização de anúncio.";
         } else if (action === "anunciar_aluguel") {
           lastChatTopic = "Anunciar para Aluguel";
-          answer = "Excelente! Na modalidade de <strong>Locação</strong>, a Mossoró Imóveis cuida da divulgação, análise do inquilino, vistoria detalhada com fotos e contrato digital de aluguel.";
+          answer = "Na modalidade de <strong>Locação e Administração</strong>, cuidamos de vistoria, divulgação, análise do inquilino e contrato digital.";
         }
 
         appendBotHtml(`
@@ -1558,11 +1863,11 @@
         const waText = encodeURIComponent(`Olá! Estava no atendimento do site da Mossoró Imóveis sobre "${lastChatTopic}" e gostaria de falar com um consultor.`);
         appendBotHtml(`
           <div class="msg bot">
-            Certo! Quando o atendimento precisa de análise personalizada, um <strong>Consultor Imobiliário da Mossoró Imóveis</strong> assume exatamente de onde paramos.<br/><br/>
-            <strong>Assunto registrado:</strong> ${lastChatTopic}
+            Certo! Um <strong>Consultor Imobiliário da Mossoró Imóveis</strong> assume exatamente de onde paramos.<br/><br/>
+            <strong>Assunto:</strong> ${lastChatTopic}
           </div>
           <div class="chat-handoff-box">
-            <div style="font-size:12px; font-weight:700; color:var(--blue-navy);">Receber contato do consultor agora:</div>
+            <div style="font-size:12px; font-weight:700; color:var(--blue-navy);">Receber contato do consultor:</div>
             <input type="text" id="handoffName" placeholder="Seu nome completo" />
             <input type="text" id="handoffPhone" placeholder="Seu WhatsApp (84) 99999-0000" />
             <button class="chat-opt-btn primary" onclick="submitHandoff()">Enviar para o Consultor</button>
@@ -1584,7 +1889,7 @@
         <div class="msg bot" style="border-color:#10B981; background:#ECFDF5; color:#065F46;">
           <strong>Solicitação enviada ao Consultor!</strong><br/>
           Protocolo #MI-2026 criado para <strong>${name}</strong> (${phone}).<br/>
-          O consultor recebeu o resumo sobre <strong>${lastChatTopic}</strong> e entrará em contato em instantes.
+          O consultor recebeu o resumo sobre <strong>${lastChatTopic}</strong> e entrará em contato.
         </div>
         <div class="chat-options-stack">
           <button class="chat-opt-btn subtle" onclick="resetChat()">Iniciar novo atendimento</button>
@@ -1603,15 +1908,13 @@
       if (low.includes("compr")) return selectFlow("comprar");
       if (low.includes("vend")) return selectFlow("vender");
       if (low.includes("anunc")) return selectFlow("anunciar");
-      if (low.includes("consultor") || low.includes("corretor") || low.includes("humano") || low.includes("atendente")) {
-        return openConsultantHandoff(text);
-      }
+      if (low.includes("consultor") || low.includes("corretor") || low.includes("humano")) return openConsultantHandoff(text);
 
       appendUserMsg(text);
       setTimeout(() => {
         appendBotHtml(`
           <div class="msg bot">
-            Entendi sua mensagem sobre "<strong>${text}</strong>". Para te dar a melhor orientação automática ou encaminhar ao especialista certo, escolha abaixo ou fale direto com nosso consultor:
+            Entendi sua dúvida sobre "<strong>${text}</strong>". Escolha uma opção abaixo ou fale direto com nosso consultor:
           </div>
           <div class="chat-options-grid">
             <button class="chat-opt-btn" onclick="selectFlow('comprar')">Comprar</button>
@@ -1623,16 +1926,19 @@
             <button class="chat-opt-btn primary" onclick="openConsultantHandoff('${text.replace(/'/g, '')}')">Falar com Consultor Imobiliário</button>
           </div>
         `);
-      }, 280);
+      }, 260);
     }
 
-    /* Inicializa o chat com boas-vindas e as 4 opções */
     resetChat();
     if (window.innerWidth > 980) {
       document.getElementById("chatWidget").classList.add("open");
     }
-
+    renderFeatured();
     renderProperties(properties);
+    populatePropertySelects();
+    selectAdminContractType("aluguel");
+    renderIssuedContractsTable();
+    refreshAdminMetrics();
   </script>
 </body>
-  </html>
+</html>
