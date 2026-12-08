@@ -3,106 +3,87 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Imobiliária Mossoró Imóveis — Seu novo lar está aqui</title>
+  <title>Imobiliária Mossoró Imóveis — Seu novo lar está aqui!</title>
   <style>
     :root {
       --blue-royal: #0047AB;
       --blue-navy: #0B2545;
       --blue-sky: #0091EA;
       --gold: #FFB300;
-      --gold-soft: #FFD54F;
+      --gold-pill: #FFD54F;
       --bg: #F8FAFC;
       --surface: #FFFFFF;
       --text: #0F172A;
       --muted: #64748B;
       --border: #E2E8F0;
       --success: #059669;
+      --danger: #DC2626;
       --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.06);
-      --shadow-lg: 0 18px 40px rgba(0, 71, 171, 0.12);
+      --shadow-lg: 0 18px 40px rgba(0, 71, 171, 0.14);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.5; }
+    html, body { background: var(--bg); color: var(--text); line-height: 1.5; overflow-x: hidden; width: 100%; }
     button { cursor: pointer; font-family: inherit; border: none; background: none; transition: all .2s ease; }
     input, select, textarea { font-family: inherit; }
     svg { flex-shrink: 0; }
+    img { display: block; max-width: 100%; }
 
-    /* Barra discreta de alternância Demo */
-    .demo-bar {
-      background: #0B2545;
-      color: #E2E8F0;
-      padding: 8px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 12px;
-    }
-    .demo-tabs { display: flex; gap: 8px; }
-    .demo-tab {
-      color: #CBD5E1;
-      background: rgba(255,255,255,0.1);
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 12px;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .demo-tab.active { background: var(--gold); color: #0B2545; }
-
-    /* Navbar igual à imagem */
+    /* NAVBAR IDÊNTICA À IMAGEM */
     header {
-      background: var(--surface);
+      background: #FFFFFF;
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
-      z-index: 50;
+      z-index: 60;
     }
     .nav-container {
-      max-width: 1240px;
+      max-width: 1260px;
       margin: 0 auto;
       padding: 12px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
-    .logo-wrap { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
+    .logo-wrap { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; flex-shrink: 0; }
     .logo-text { display: flex; flex-direction: column; line-height: 1.02; }
     .logo-sub { font-size: 11px; font-weight: 700; color: #1E293B; }
     .logo-main { font-size: 20px; font-weight: 900; color: var(--blue-royal); letter-spacing: -0.4px; }
 
-    .nav-links { display: flex; gap: 8px; align-items: center; }
-    .nav-links a {
+    .nav-links { display: flex; gap: 6px; align-items: center; }
+    .nav-links a, .nav-links button {
       text-decoration: none;
-      color: #334155;
+      color: #1E293B;
       font-weight: 600;
       font-size: 14px;
       padding: 8px 16px;
       border-radius: 999px;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
     }
     .nav-links a.active { background: var(--blue-royal); color: #fff; }
-    .nav-links a:not(.active):hover { background: #F1F5F9; color: var(--blue-royal); }
+    .nav-links a:not(.active):hover, .nav-links button:hover { background: #F1F5F9; color: var(--blue-royal); }
 
     .nav-divider { width: 1px; height: 28px; background: var(--border); margin: 0 4px; }
 
-    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
     .btn-google-nav {
       background: #fff;
       border: 1px solid #CBD5E1;
       border-radius: 999px;
-      padding: 7px 16px;
+      padding: 6px 15px;
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       font-size: 12px;
       font-weight: 700;
       color: #1E293B;
       text-align: left;
       line-height: 1.15;
+      white-space: nowrap;
     }
     .btn-google-nav:hover { background: #F8FAFC; border-color: #94A3B8; }
     .btn-client-area {
@@ -112,63 +93,133 @@
       padding: 10px 18px;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       font-size: 13px;
       font-weight: 700;
+      white-space: nowrap;
     }
-    .btn-client-area:hover { background: #003785; }
+    .btn-client-area:hover { background: #003580; }
 
-    /* Hero Claro Fiel ao Mockup */
+    .btn-hamburger {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      align-items: center;
+      justify-content: center;
+      color: var(--blue-navy);
+      border: 1px solid var(--border);
+    }
+
+    /* Menu Mobile Drawer */
+    .mobile-menu {
+      display: none;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a, .mobile-menu button {
+      text-align: left;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      color: #1E293B;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .mobile-menu a:hover, .mobile-menu button:hover { background: #EFF6FF; color: var(--blue-royal); }
+
+    /* HERO FIEL À IMAGEM (DESKTOP PANORÂMICO COM DEGRADÊ BRANCO À ESQUERDA; MOBILE TRAVADO SEM SOBREPOSIÇÃO) */
     .hero {
       position: relative;
-      background: linear-gradient(105deg, #FFFFFF 0%, #F1F6FD 46%, #DBEAFE 72%, #FDE68A 100%);
+      background: #FFFFFF;
       overflow: hidden;
-      padding: 58px 24px 64px;
       border-bottom: 1px solid var(--border);
     }
-    .hero-art {
+    .hero-desktop-bg {
       position: absolute;
-      right: 0;
       top: 0;
+      right: 0;
       bottom: 0;
-      width: 55%;
-      pointer-events: none;
-      opacity: 0.92;
+      width: 62%;
+      z-index: 1;
+      overflow: hidden;
     }
-    .hero-inner {
-      max-width: 1240px;
-      margin: 0 auto;
-      position: relative;
+    .hero-desktop-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero-desktop-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, #FFFFFF 0%, rgba(255,255,255,0.92) 18%, rgba(255,255,255,0.28) 48%, rgba(255,255,255,0) 75%);
       z-index: 2;
     }
+    /* Faixa azul e amarela no canto superior direito da imagem */
+    .hero-corner-ribbon {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 220px;
+      height: 130px;
+      z-index: 3;
+      pointer-events: none;
+    }
+    .hero-mobile-photo {
+      display: none;
+      width: 100%;
+      height: 200px;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-mobile-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    .hero-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 58px 24px 64px;
+      position: relative;
+      z-index: 4;
+    }
     .hero h1 {
-      font-size: clamp(32px, 4.5vw, 52px);
+      font-size: clamp(32px, 4.4vw, 54px);
       font-weight: 900;
       color: var(--blue-navy);
-      line-height: 1.08;
-      max-width: 540px;
-      margin-bottom: 16px;
+      line-height: 1.07;
+      max-width: 480px;
+      margin-bottom: 14px;
       letter-spacing: -1px;
     }
     .hero p {
-      font-size: 18px;
+      font-size: 17px;
       color: #334155;
-      max-width: 500px;
-      margin-bottom: 30px;
+      max-width: 470px;
+      margin-bottom: 28px;
     }
     .hero p strong { color: var(--blue-royal); }
 
-    /* Barra de Busca Idêntica ao Mockup */
+    /* BARRA DE BUSCA IGUAL À IMAGEM */
     .search-bar {
-      background: #fff;
+      background: #FFFFFF;
       border-radius: 14px;
       padding: 7px 7px 7px 16px;
       display: flex;
       align-items: center;
       gap: 10px;
       max-width: 720px;
-      box-shadow: var(--shadow-lg);
-      border: 1px solid rgba(226, 232, 240, 0.9);
+      box-shadow: 0 14px 36px rgba(11, 37, 69, 0.14);
+      border: 1px solid #E2E8F0;
     }
     .search-bar input {
       flex: 1;
@@ -176,7 +227,7 @@
       outline: none;
       font-size: 14px;
       color: var(--text);
-      min-width: 140px;
+      min-width: 120px;
     }
     .icon-btn-mic {
       width: 38px;
@@ -191,21 +242,96 @@
     .btn-search {
       background: var(--blue-royal);
       color: #fff;
-      padding: 12px 26px;
+      padding: 12px 28px;
       border-radius: 10px;
       font-weight: 700;
       font-size: 14px;
+      white-space: nowrap;
     }
-    .btn-search:hover { background: #003785; }
+    .btn-search:hover { background: #003580; }
 
-    /* Seção Imóveis */
-    .section { max-width: 1240px; margin: 40px auto 70px; padding: 0 24px; }
+    /* FILTROS DE BUSCA COMPLETOS (ALUGUEL, VENDA, CASAS, APTS, QUITINETES, MOBÍLIA, BAIRRO) */
+    .filters-section {
+      max-width: 1260px;
+      margin: 24px auto 0;
+      padding: 0 24px;
+    }
+    .filters-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .purpose-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .purpose-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+    .pill-purpose {
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      background: #F1F5F9;
+      color: #334155;
+    }
+    .pill-purpose.active { background: var(--blue-royal); color: #fff; }
+    .pill-purpose.rent.active { background: var(--gold); color: #0B2545; }
+
+    .filters-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      align-items: end;
+    }
+    .filter-field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 5px;
+      letter-spacing: 0.4px;
+    }
+    .filter-field select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #CBD5E1;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      background: #fff;
+      color: var(--text);
+      outline: none;
+    }
+    .btn-reset {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid #CBD5E1;
+      background: #F8FAFC;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue-royal);
+    }
+    .btn-reset:hover { background: #EFF6FF; }
+
+    /* VITRINE DE IMÓVEIS */
+    .section { max-width: 1260px; margin: 28px auto 70px; padding: 0 24px; }
     .section-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 22px;
-      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 10px;
     }
     .section-head h2 { font-size: 24px; font-weight: 800; color: var(--blue-navy); }
     .link-all {
@@ -219,7 +345,7 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
       gap: 22px;
     }
     .card {
@@ -233,63 +359,89 @@
       transition: transform .2s, box-shadow .2s;
     }
     .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
+    /* FOTO TRAVADA — SELOS APENAS NA BORDA SUPERIOR, ZERO TEXTO SOBRE O CENTRO */
     .card-thumb {
-      height: 190px;
+      width: 100%;
+      height: 195px;
       position: relative;
       overflow: hidden;
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
+      background: #E2E8F0;
+      flex-shrink: 0;
+    }
+    .card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
     .card-badges {
       position: absolute;
-      top: 12px;
-      left: 12px;
-      right: 12px;
+      top: 10px;
+      left: 10px;
+      right: 10px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 6px;
       z-index: 3;
     }
-    .badge-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    .badge-group { display: flex; gap: 5px; flex-wrap: nowrap; overflow: hidden; }
     .pill-badge {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      padding: 5px 10px;
+      gap: 4px;
+      padding: 4px 9px;
       border-radius: 999px;
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.18);
     }
     .pill-blue { background: #0056B3; color: #fff; }
-    .pill-gold { background: var(--gold-soft); color: #0F172A; }
+    .pill-gold { background: var(--gold-pill); color: #0F172A; }
 
     .btn-fav {
-      width: 34px;
-      height: 34px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
-      background: #fff;
+      background: rgba(255,255,255,0.95);
       color: #334155;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.16);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+      flex-shrink: 0;
     }
     .btn-fav.liked { color: #EF4444; }
 
-    .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+    .card-subtags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+    .subtag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .subtag-venda { background: #DBEAFE; color: #1E40AF; }
+    .subtag-aluguel { background: #FEF3C7; color: #92400E; }
+    .subtag-mob { background: #ECFDF5; color: #065F46; }
+    .subtag-sem { background: #F1F5F9; color: #475569; }
+
     .card-title { font-size: 17px; font-weight: 800; color: var(--blue-navy); margin-bottom: 4px; }
     .card-loc {
       font-size: 13px;
       color: var(--muted);
       display: flex;
       align-items: center;
-      gap: 5px;
-      margin-bottom: 10px;
+      gap: 4px;
+      margin-bottom: 8px;
     }
-    .card-price { font-size: 21px; font-weight: 900; color: var(--blue-royal); margin-bottom: 12px; }
+    .card-price { font-size: 20px; font-weight: 900; color: var(--blue-royal); margin-bottom: 12px; }
     .card-specs {
       display: flex;
       align-items: center;
@@ -297,27 +449,63 @@
       padding-top: 12px;
       border-top: 1px solid var(--border);
       margin-top: auto;
+      gap: 8px;
     }
-    .specs-icons { display: flex; gap: 14px; color: #475569; font-size: 13px; font-weight: 700; }
-    .spec-item { display: inline-flex; align-items: center; gap: 5px; }
+    .specs-icons { display: flex; gap: 12px; color: #475569; font-size: 13px; font-weight: 700; }
+    .spec-item { display: inline-flex; align-items: center; gap: 4px; }
     .btn-contract-sm {
       background: #EFF6FF;
       color: var(--blue-royal);
-      padding: 7px 12px;
+      padding: 7px 13px;
       border-radius: 999px;
       font-size: 12px;
       font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
+      white-space: nowrap;
     }
     .btn-contract-sm:hover { background: var(--blue-royal); color: #fff; }
 
-    /* Chatbot Fiel ao Mockup */
+    /* PAINEL ADMIN PROTEGIDO POR SENHA */
+    .admin-panel { display: none; max-width: 1260px; margin: 28px auto 70px; padding: 0 24px; }
+    .admin-panel.active { display: block; }
+    .admin-topbar {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .admin-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 22px; }
+    .panel-box { background: #fff; border-radius: 18px; padding: 24px; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 5px; color: #334155; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; font-size: 14px; background: #fff;
+    }
+    .btn-solid-primary {
+      background: var(--blue-royal); color: #fff; padding: 12px 18px; border-radius: 999px;
+      font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    }
+    .btn-solid-success {
+      background: var(--success); color: #fff; padding: 12px 18px; border-radius: 999px;
+      font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    }
+    .btn-lock-out {
+      background: #FEE2E2; color: #991B1B; padding: 9px 16px; border-radius: 999px;
+      font-weight: 700; font-size: 13px; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .progress-bar { height: 10px; background: #E2E8F0; border-radius: 999px; overflow: hidden; margin: 12px 0; }
+    .progress-fill { height: 100%; width: 0%; background: var(--success); transition: width 0.35s ease; }
+
+    /* CHATBOT IGUAL AO MOCKUP (ABERTO NO DESKTOP, RECOLHIDO NO CELULAR) */
     .chat-fab {
       position: fixed;
-      bottom: 22px;
-      right: 22px;
+      bottom: 20px;
+      right: 20px;
       z-index: 90;
       width: 58px;
       height: 58px;
@@ -331,13 +519,13 @@
     }
     .chat-widget {
       position: fixed;
-      bottom: 92px;
-      right: 22px;
-      width: 340px;
+      bottom: 88px;
+      right: 20px;
+      width: 335px;
       max-width: calc(100vw - 32px);
       background: #fff;
       border-radius: 20px;
-      box-shadow: 0 22px 55px rgba(15, 23, 42, 0.24);
+      box-shadow: 0 22px 55px rgba(15, 23, 42, 0.25);
       border: 1px solid var(--border);
       display: none;
       flex-direction: column;
@@ -348,7 +536,7 @@
     .chat-header {
       background: linear-gradient(135deg, #0047AB, #0077D9);
       color: #fff;
-      padding: 14px 16px;
+      padding: 13px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -358,15 +546,16 @@
       width: 38px;
       height: 38px;
       border-radius: 50%;
-      background: rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.2);
       display: flex;
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
     }
     .chat-body {
-      padding: 14px;
+      padding: 13px;
       background: #F8FAFC;
-      max-height: 330px;
+      max-height: 320px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
@@ -379,11 +568,20 @@
       padding: 10px;
       box-shadow: var(--shadow-sm);
     }
+    .chat-rec-photo {
+      width: 100%;
+      height: 92px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 8px;
+      background: #E2E8F0;
+    }
+    .chat-rec-photo img { width: 100%; height: 100%; object-fit: cover; }
     .btn-visit-full {
       width: 100%;
       background: var(--blue-royal);
       color: #fff;
-      padding: 10px;
+      padding: 9px;
       border-radius: 999px;
       font-weight: 700;
       font-size: 13px;
@@ -393,67 +591,33 @@
       gap: 7px;
       margin-top: 8px;
     }
-    .btn-visit-full:hover { background: #003785; }
+    .btn-visit-full:hover { background: #003580; }
     .msg { max-width: 86%; padding: 9px 12px; border-radius: 14px; font-size: 13px; }
     .msg.user { background: var(--blue-royal); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
     .msg.bot { background: #fff; border: 1px solid var(--border); align-self: flex-start; border-bottom-left-radius: 4px; }
-
     .chat-footer {
-      padding: 10px 12px;
+      padding: 9px 12px;
       background: #fff;
       border-top: 1px solid var(--border);
       display: flex;
       align-items: center;
       gap: 6px;
     }
-    .chat-footer input {
-      flex: 1;
-      border: none;
-      outline: none;
-      font-size: 13px;
-      padding: 6px;
-    }
+    .chat-footer input { flex: 1; border: none; outline: none; font-size: 13px; padding: 6px; }
     .btn-send-circle {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: var(--blue-royal);
-      color: #fff;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
+      width: 36px; height: 36px; border-radius: 50%; background: var(--blue-royal); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
     }
 
-    /* Admin View */
-    .admin-panel { display: none; max-width: 1240px; margin: 32px auto 70px; padding: 0 24px; }
-    .admin-panel.active { display: block; }
-    .admin-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 24px; }
-    .panel-box { background: #fff; border-radius: 18px; padding: 24px; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
-    .form-group { margin-bottom: 14px; }
-    .form-group label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 5px; color: #334155; }
-    .form-group input, .form-group select, .form-group textarea {
-      width: 100%; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 10px; font-size: 14px;
-    }
-    .btn-solid-primary {
-      background: var(--blue-royal); color: #fff; padding: 12px 18px; border-radius: 999px;
-      font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    }
-    .btn-solid-success {
-      background: var(--success); color: #fff; padding: 12px 18px; border-radius: 999px;
-      font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    }
-    .progress-bar { height: 10px; background: #E2E8F0; border-radius: 999px; overflow: hidden; margin: 12px 0; }
-    .progress-fill { height: 100%; width: 0%; background: var(--success); transition: width 0.35s ease; }
-
-    /* Modais */
+    /* MODAIS */
     .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.6);
-      display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px;
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.65);
+      display: none; align-items: center; justify-content: center; z-index: 120; padding: 16px;
     }
     .modal-backdrop.open { display: flex; }
     .modal {
-      background: #fff; width: 100%; max-width: 560px; border-radius: 20px;
-      padding: 26px; position: relative; max-height: 92vh; overflow-y: auto; box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+      background: #fff; width: 100%; max-width: 540px; border-radius: 20px;
+      padding: 26px; position: relative; max-height: 92vh; overflow-y: auto; box-shadow: 0 25px 60px rgba(0,0,0,0.28);
     }
     .modal-close {
       position: absolute; top: 16px; right: 16px; width: 32px; height: 32px;
@@ -471,44 +635,36 @@
     .step.done { background: #D1FAE5; color: #065F46; }
     .contract-paper {
       background: #FFFDF7; border: 1px solid #E2E8F0; border-radius: 12px;
-      padding: 14px; font-size: 12px; color: #334155; max-height: 190px; overflow-y: auto; line-height: 1.6;
+      padding: 14px; font-size: 12px; color: #334155; max-height: 195px; overflow-y: auto; line-height: 1.6;
     }
+    .error-msg { color: var(--danger); font-size: 12px; font-weight: 700; margin-bottom: 10px; display: none; }
 
     footer { background: var(--blue-navy); color: #CBD5E1; text-align: center; padding: 28px 20px; font-size: 13px; }
 
-    @media (max-width: 920px) {
-      .nav-links, .nav-divider { display: none; }
-      .hero-art { opacity: 0.25; width: 100%; }
+    @media (max-width: 980px) {
+      .nav-links, .nav-divider, .btn-google-nav, .btn-client-area { display: none; }
+      .btn-hamburger { display: inline-flex; }
+      .hero-desktop-bg { display: none; }
+      .hero-mobile-photo { display: block; }
+      .hero-inner { padding: 20px 20px 30px; }
+      .hero h1, .hero p { max-width: 100%; }
+      .filters-grid { grid-template-columns: repeat(2, 1fr); }
       .admin-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 540px) {
-      .btn-google-nav span { display: none; }
-      .btn-google-nav { padding: 9px; }
+      .filters-grid { grid-template-columns: 1fr; }
+      .search-bar { padding: 6px 6px 6px 12px; }
+      .btn-search { padding: 10px 16px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Barra de alternância Site vs Admin -->
-  <div class="demo-bar">
-    <div><strong>PROJETO EXCLUSIVO MOSSORÓ IMÓVEIS</strong> — Versão Visual Limpa (Ícones Vetoriais)</div>
-    <div class="demo-tabs">
-      <button class="demo-tab active" id="tabSite" onclick="switchView('site')">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18"/></svg>
-        Visão do Site
-      </button>
-      <button class="demo-tab" id="tabAdmin" onclick="switchView('admin')">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-        Painel Admin + Transmissão
-      </button>
-    </div>
-  </div>
-
-  <!-- Navbar Fiel ao Mockup -->
+  <!-- NAVBAR LIMPA E IDÊNTICA AO MOCKUP -->
   <header>
     <div class="nav-container">
       <a href="#" class="logo-wrap" onclick="switchView('site')">
-        <svg width="48" height="40" viewBox="0 0 110 90" fill="none">
+        <svg width="46" height="38" viewBox="0 0 110 90" fill="none">
           <path d="M14 70V28L36 16V68" stroke="#FFB300" stroke-width="6" fill="#FFD54F" fill-opacity="0.25"/>
           <path d="M26 68V32L36 27V68" fill="#FFB300"/>
           <path d="M40 68V18L66 6V70" stroke="#0047AB" stroke-width="6" fill="#0091EA" fill-opacity="0.2"/>
@@ -523,120 +679,216 @@
       </a>
 
       <nav class="nav-links">
-        <a href="#" class="active" onclick="switchView('site')">Início</a>
-        <a href="#imoveis" onclick="switchView('site')">Imóveis</a>
+        <a href="#" class="active" onclick="setPurpose('Todos'); switchView('site')">Início</a>
+        <a href="#catalogo" onclick="setPurpose('Todos'); switchView('site')">Imóveis</a>
+        <a href="#catalogo" onclick="setPurpose('Aluguel'); switchView('site')">Aluguéis</a>
         <a href="#" onclick="openContractModal(1)">Contratos</a>
-        <a href="#" onclick="switchView('admin')">Admin</a>
+        <button onclick="requestAdminAccess()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Admin
+        </button>
       </nav>
 
       <div class="nav-actions">
         <div class="nav-divider"></div>
-        <button class="btn-google-nav" id="btnGoogleTop" onclick="openLoginModal()">
-          <svg width="18" height="18" viewBox="0 0 24 24">
+        <button class="btn-google-nav" onclick="openLoginModal()">
+          <svg width="17" height="17" viewBox="0 0 24 24">
             <path fill="#4285F4" d="M23.7 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.6c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.6-5.2 3.6-8.8z"/>
             <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.2 0-5.9-2.1-6.9-5H1.1v3.1C3.1 21.3 7.2 24 12 24z"/>
             <path fill="#FBBC05" d="M5.1 14.2c-.2-.7-.4-1.5-.4-2.2s.1-1.5.4-2.2V6.7H1.1C.4 8.3 0 10.1 0 12s.4 3.7 1.1 5.3l4-3.1z"/>
             <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.2 0 3.1 2.7 1.1 6.7l4 3.1c1-2.9 3.7-5 6.9-5z"/>
           </svg>
-          <span>Entrar com Google<br/><small style="font-weight:500;color:#64748B;">ou Cadastrar</small></span>
+          <span>Entrar com Google<br/><small style="font-weight:500;color:#64748B;">Cadastrar</small></span>
         </button>
         <button class="btn-client-area" id="btnClientArea" onclick="openLoginModal()">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           Área do Cliente
+        </button>
+        <button class="btn-hamburger" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#" onclick="setPurpose('Todos'); switchView('site'); toggleMobileMenu()">Início — Todos os Imóveis</a>
+      <a href="#catalogo" onclick="setPurpose('Venda'); switchView('site'); toggleMobileMenu()">Comprar Imóvel</a>
+      <a href="#catalogo" onclick="setPurpose('Aluguel'); switchView('site'); toggleMobileMenu()">Alugar (Casas, Apts, Quitinetes)</a>
+      <button onclick="openLoginModal(); toggleMobileMenu()">Entrar com Google / Cadastrar</button>
+      <button onclick="requestAdminAccess(); toggleMobileMenu()" style="color:#0047AB;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        Painel Administrativo (Senha)
+      </button>
+    </div>
   </header>
 
-  <!-- VISÃO DO SITE -->
+  <!-- SITE PÚBLICO -->
   <main id="siteView">
     <section class="hero">
-      <!-- Arte vetorial arquitetônica limpa ao fundo direito -->
-      <svg class="hero-art" viewBox="0 0 700 420" fill="none" preserveAspectRatio="xMaxYMid slice">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.25"/>
-            <stop offset="100%" stop-color="#FCD34D" stop-opacity="0.45"/>
-          </linearGradient>
-        </defs>
-        <rect width="700" height="420" fill="url(#sky)"/>
-        <path d="M580 0 L700 0 L700 120 Q630 60 580 0 Z" fill="#0047AB" fill-opacity="0.85"/>
-        <path d="M540 0 L595 0 Q645 55 700 95 L700 135 Q620 80 540 0 Z" fill="#FFB300"/>
-        <!-- Villa contemporânea estilizada -->
-        <rect x="210" y="150" width="410" height="190" rx="6" fill="#FFFFFF" fill-opacity="0.9"/>
-        <rect x="190" y="138" width="450" height="18" rx="4" fill="#1E293B"/>
-        <rect x="240" y="180" width="160" height="125" rx="4" fill="#FDE68A" fill-opacity="0.75" stroke="#334155" stroke-width="3"/>
-        <rect x="425" y="180" width="170" height="125" rx="4" fill="#FEF08A" fill-opacity="0.8" stroke="#334155" stroke-width="3"/>
-        <rect x="140" y="340" width="520" height="55" rx="8" fill="#0284C7" fill-opacity="0.7"/>
+      <!-- Fundo direito no Desktop exatamente igual ao mockup -->
+      <div class="hero-desktop-bg">
+        <img src="https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?auto=format&fit=crop&w=1400&q=80" alt="Casa contemporânea ao pôr do sol" />
+      </div>
+      <svg class="hero-corner-ribbon" viewBox="0 0 220 130" fill="none">
+        <path d="M40 0 L220 0 L220 95 Q135 55 40 0 Z" fill="#0047AB"/>
+        <path d="M10 0 L52 0 Q135 50 220 88 L220 112 Q120 65 10 0 Z" fill="#FFB300"/>
       </svg>
 
       <div class="hero-inner">
-        <h1>Seu novo lar<br/>está aqui!</h1>
+        <!-- Foto limpa no topo do celular (sem texto por cima!) -->
+        <div class="hero-mobile-photo">
+          <img src="https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?auto=format&fit=crop&w=1000&q=80" alt="Casa contemporânea" />
+        </div>
+
+        <h1>Seu novo lar está aqui!</h1>
         <p>Os melhores imóveis de <strong>Mossoró</strong>, com segurança, praticidade e atendimento premium.</p>
 
         <div class="search-bar">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0047AB" stroke-width="2.4"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input type="text" id="aiSearchInput" placeholder="Busque como você fala: Ex: Casa 3 quartos em Nova Betânia até 850 mil" onkeypress="if(event.key==='Enter') filterBySearch()" />
-          <button class="icon-btn-mic" title="Busca por Voz" onclick="simulateVoiceSearch()">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0047AB" stroke-width="2.4"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="aiSearchInput" placeholder="Busque como você fala: Ex: Casa 3 quartos em Nova Betânia até 850 mil" oninput="applyFilters()" />
+          <button class="icon-btn-mic" title="Busca por voz" onclick="simulateVoiceSearch()">
             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
           </button>
-          <button class="btn-search" onclick="filterBySearch()">Buscar</button>
+          <button class="btn-search" onclick="applyFilters()">Buscar</button>
         </div>
       </div>
     </section>
 
-    <section class="section" id="imoveis">
-      <div class="section-head">
-        <div>
-          <h2>Imóveis à Venda</h2>
-          <p id="filterStatus" style="font-size:13px; color:var(--muted);">Imóveis exclusivos com Contrato Digital e Assinatura Online</p>
+    <!-- FILTROS AVANÇADOS (VENDA, ALUGUEL, TIPO, MOBÍLIA, BAIRRO) -->
+    <section class="filters-section" id="catalogo">
+      <div class="filters-card">
+        <div class="purpose-row">
+          <div class="purpose-pills">
+            <button class="pill-purpose active" id="pTodos" onclick="setPurpose('Todos')">Todos</button>
+            <button class="pill-purpose" id="pVenda" onclick="setPurpose('Venda')">Comprar</button>
+            <button class="pill-purpose rent" id="pAluguel" onclick="setPurpose('Aluguel')">Alugar</button>
+          </div>
+          <span style="font-size:13px; font-weight:700; color:var(--blue-royal);" id="resultCounter">12 imóveis encontrados</span>
         </div>
-        <button class="link-all" onclick="resetFilter()">
+
+        <div class="filters-grid">
+          <div class="filter-field">
+            <label>Tipo de Imóvel</label>
+            <select id="filterType" onchange="applyFilters()">
+              <option value="Todos">Todos (Casas, Apts, Quitinetes)</option>
+              <option value="Casa">Casas</option>
+              <option value="Apartamento">Apartamentos</option>
+              <option value="Quitinete">Quitinetes / Studios</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label>Mobília</label>
+            <select id="filterFurnished" onchange="applyFilters()">
+              <option value="Todos">Mobiliado ou Sem Mobília</option>
+              <option value="Mobiliado">Somente Mobiliado</option>
+              <option value="Sem mobília">Sem Mobília</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label>Bairro em Mossoró</label>
+            <select id="filterNeighborhood" onchange="applyFilters()">
+              <option value="Todos">Todos os Bairros</option>
+              <option value="Nova Betânia">Nova Betânia</option>
+              <option value="Alto de São Manoel">Alto de São Manoel</option>
+              <option value="Centro">Centro</option>
+              <option value="Abolição">Abolição</option>
+              <option value="Costa e Silva">Costa e Silva</option>
+              <option value="Santo Antônio">Santo Antônio</option>
+              <option value="Planalto 13 de Maio">Planalto 13 de Maio</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <button class="btn-reset" onclick="resetFilters()">Limpar Filtros</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VITRINE -->
+    <section class="section">
+      <div class="section-head">
+        <h2>Imóveis à Venda e Para Alugar</h2>
+        <button class="link-all" onclick="resetFilters()">
           Ver todos os imóveis
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </button>
       </div>
-
       <div class="grid" id="propertyGrid"></div>
     </section>
   </main>
 
-  <!-- PAINEL ADMIN + LISTA DE TRANSMISSÃO -->
+  <!-- PAINEL ADMINISTRATIVO (ACESSO POR SENHA) -->
   <section class="admin-panel" id="adminView">
-    <div class="section-head">
+    <div class="admin-topbar">
       <div>
-        <h2>Painel Administrativo Exclusivo — Mossoró Imóveis</h2>
-        <p style="font-size:13px; color:var(--muted);">Cadastre o imóvel no site e dispare automaticamente na Lista de Transmissão para sua base.</p>
+        <h2 style="font-size:20px; color:var(--blue-navy);">Painel Administrativo Exclusivo — Mossoró Imóveis</h2>
+        <p style="font-size:13px; color:var(--muted);">Acesso protegido por senha. Cadastre novos imóveis e dispare para toda a Lista de Transmissão.</p>
       </div>
-      <button class="btn-client-area" onclick="switchView('site')">Voltar ao Site</button>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button class="btn-client-area" onclick="switchView('site')">Voltar ao Site</button>
+        <button class="btn-lock-out" onclick="logoutAdmin()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Bloquear Painel
+        </button>
+      </div>
     </div>
 
     <div class="admin-grid">
       <div class="panel-box">
-        <h3 style="color:var(--blue-navy); margin-bottom:14px;">1. Cadastrar Novo Imóvel</h3>
+        <h3 style="color:var(--blue-navy); margin-bottom:14px;">1. Cadastrar Novo Imóvel no Site</h3>
         <div class="form-group">
           <label>Título do Imóvel</label>
           <input type="text" id="newTitle" value="Casa de Alto Padrão 3 Suítes" />
         </div>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
           <div class="form-group">
-            <label>Bairro</label>
-            <input type="text" id="newNeighborhood" value="Nova Betânia" />
+            <label>Finalidade</label>
+            <select id="newPurpose">
+              <option value="Venda">Venda</option>
+              <option value="Aluguel">Aluguel</option>
+            </select>
           </div>
           <div class="form-group">
-            <label>Valor</label>
-            <input type="text" id="newPrice" value="R$ 890.000,00" />
+            <label>Tipo</label>
+            <select id="newType">
+              <option value="Casa">Casa</option>
+              <option value="Apartamento">Apartamento</option>
+              <option value="Quitinete">Quitinete</option>
+            </select>
           </div>
         </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <div class="form-group">
+            <label>Mobília</label>
+            <select id="newFurnished">
+              <option value="Sem mobília">Sem mobília</option>
+              <option value="Mobiliado">Mobiliado</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Bairro</label>
+            <select id="newNeighborhood">
+              <option value="Nova Betânia">Nova Betânia</option>
+              <option value="Alto de São Manoel">Alto de São Manoel</option>
+              <option value="Centro">Centro</option>
+              <option value="Abolição">Abolição</option>
+              <option value="Costa e Silva">Costa e Silva</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Valor (R$)</label>
+          <input type="text" id="newPrice" value="R$ 890.000,00" />
+        </div>
         <button class="btn-solid-primary" style="width:100%;" onclick="publishPropertyDemo()">
-          Publicar no Site e Preparar Transmissão
+          Publicar Imóvel e Liberar Transmissão
         </button>
       </div>
 
       <div class="panel-box">
         <h3 style="color:var(--blue-navy); margin-bottom:10px;">2. Lista de Transmissão Imediata</h3>
         <div class="form-group">
-          <label>Selecionar Clientes Cadastrados</label>
+          <label>Selecionar Base de Clientes</label>
           <select id="broadcastTarget">
             <option value="all">Todos os clientes cadastrados (1.248 clientes)</option>
             <option value="ai">Clientes compatíveis selecionados pela IA (96 clientes)</option>
@@ -644,7 +896,7 @@
         </div>
         <div style="background:#F8FAFC; border:1px solid var(--border); border-radius:12px; padding:12px; font-size:13px; margin-bottom:14px;">
           <strong>Prévia da Mensagem (WhatsApp Oficial + E-mail):</strong><br/>
-          <span id="broadcastPreview">Novidade na Imobiliária Mossoró Imóveis: Casa de Alto Padrão 3 Suítes em Nova Betânia por R$ 890.000,00. Acesse para agendar visita ou enviar proposta digital.</span>
+          <span id="broadcastPreview">Novidade na Imobiliária Mossoró Imóveis: Casa de Alto Padrão 3 Suítes em Nova Betânia por R$ 890.000,00. Clique para agendar visita ou fechar contrato digital.</span>
         </div>
         <button class="btn-solid-success" style="width:100%;" onclick="runBroadcast()">
           Disparar Lista de Transmissão Agora
@@ -661,12 +913,46 @@
     </div>
   </section>
 
-  <!-- MODAL LOGIN / CADASTRO -->
+  <!-- MODAL SENHA DO PAINEL ADMIN -->
+  <div class="modal-backdrop" id="adminAuthModal">
+    <div class="modal" style="max-width:410px;">
+      <button class="modal-close" onclick="closeModal('adminAuthModal')">×</button>
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+        <div style="width:40px; height:40px; border-radius:12px; background:#DBEAFE; color:var(--blue-royal); display:flex; align-items:center; justify-content:center;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <div>
+          <h3 style="color:var(--blue-navy); font-size:18px;">Acesso Administrativo</h3>
+          <p style="font-size:12px; color:var(--muted);">Área protegida por senha da corretora</p>
+        </div>
+      </div>
+
+      <div style="background:#EFF6FF; border:1px solid #BFDBFE; border-radius:10px; padding:10px 12px; font-size:12px; color:#1E40AF; margin-bottom:14px;">
+        <strong>Senha do demonstrativo:</strong> <code>mossoro2026</code>
+        <button onclick="document.getElementById('adminPassInput').value='mossoro2026'" style="margin-left:8px; text-decoration:underline; font-weight:700; color:#0047AB;">Preencher</button>
+      </div>
+
+      <div class="form-group">
+        <label>E-mail do Administrador</label>
+        <input type="email" id="adminUserInput" value="admin@mossoroimoveis.com.br" />
+      </div>
+      <div class="form-group">
+        <label>Senha</label>
+        <input type="password" id="adminPassInput" placeholder="Digite a senha" onkeypress="if(event.key==='Enter') verifyAdminPassword()" />
+      </div>
+      <div class="error-msg" id="adminAuthError">Senha incorreta. Use: mossoro2026</div>
+      <button class="btn-solid-primary" style="width:100%;" onclick="verifyAdminPassword()">
+        Entrar no Painel Admin
+      </button>
+    </div>
+  </div>
+
+  <!-- MODAL LOGIN / CADASTRO CLIENTE -->
   <div class="modal-backdrop" id="loginModal">
     <div class="modal">
       <button class="modal-close" onclick="closeModal('loginModal')">×</button>
       <h3 style="color:var(--blue-navy); margin-bottom:4px;">Área do Cliente — Mossoró Imóveis</h3>
-      <p style="font-size:13px; color:var(--muted); margin-bottom:16px;">Entre para salvar favoritos, agendar visitas e assinar contratos digitais.</p>
+      <p style="font-size:13px; color:var(--muted); margin-bottom:16px;">Entre para salvar favoritos, agendar visitas e assinar contratos de compra ou locação.</p>
 
       <button class="social-btn" onclick="completeLogin('Carlos Eduardo (Google)')">
         <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.7 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.6c-.3 1.5-1.1 2.8-2.4 3.6v3h3.9c2.3-2.1 3.6-5.2 3.6-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.2 0-5.9-2.1-6.9-5H1.1v3.1C3.1 21.3 7.2 24 12 24z"/><path fill="#FBBC05" d="M5.1 14.2c-.2-.7-.4-1.5-.4-2.2s.1-1.5.4-2.2V6.7H1.1C.4 8.3 0 10.1 0 12s.4 3.7 1.1 5.3l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C17.9 1.2 15.2 0 12 0 7.2 0 3.1 2.7 1.1 6.7l4 3.1c1-2.9 3.7-5 6.9-5z"/></svg>
@@ -699,7 +985,7 @@
     </div>
   </div>
 
-  <!-- MODAL CONTRATO DIGITAL -->
+  <!-- MODAL CONTRATO DIGITAL (VENDA OU ALUGUEL) -->
   <div class="modal-backdrop" id="contractModal">
     <div class="modal" style="max-width:600px;">
       <button class="modal-close" onclick="closeModal('contractModal')">×</button>
@@ -715,11 +1001,11 @@
 
       <div id="stepBody1">
         <div class="form-group">
-          <label>Valor e Condição da Proposta</label>
-          <input type="text" id="propOffer" value="R$ 830.000,00 (Entrada R$ 150.000 + Financiamento)" />
+          <label>Condição da Proposta</label>
+          <input type="text" id="propOffer" value="R$ 830.000,00 (Entrada + Financiamento)" />
         </div>
         <div class="form-group">
-          <label>Nome do Comprador</label>
+          <label>Nome Completo</label>
           <input type="text" id="propBuyer" value="Carlos Eduardo Fernandes" />
         </div>
         <button class="btn-solid-primary" style="width:100%;" onclick="goStep(2)">Avançar para Envio de Documentos</button>
@@ -727,8 +1013,8 @@
 
       <div id="stepBody2" style="display:none;">
         <div style="border:2px dashed var(--blue-sky); background:#F0F9FF; border-radius:12px; padding:18px; text-align:center; margin-bottom:14px;">
-          <strong>CNH_Comprador.pdf</strong> validado automaticamente pela IA<br/>
-          <span style="font-size:12px; color:#065F46;">Dados conferidos para preenchimento automático da minuta.</span>
+          <strong>CNH_Cliente.pdf</strong> validado automaticamente pela IA<br/>
+          <span style="font-size:12px; color:#065F46;">Dados extraídos para preenchimento automático do contrato.</span>
         </div>
         <button class="btn-solid-primary" style="width:100%;" onclick="goStep(3)">Gerar Minuta do Contrato</button>
       </div>
@@ -740,14 +1026,14 @@
 
       <div id="stepBody4" style="display:none; text-align:center;">
         <div id="signPending">
-          <p style="font-size:14px; margin-bottom:14px;">Assine digitalmente com validade jurídica (Lei 14.063/2020) e emita o Pix do sinal de reserva:</p>
+          <p style="font-size:14px; margin-bottom:14px;">Assine digitalmente com validade jurídica (Lei 14.063/2020) e gere o Pix de reserva:</p>
           <button class="btn-solid-success" style="width:100%;" onclick="finishContract()">Assinar Contrato Eletronicamente</button>
         </div>
         <div id="signDone" style="display:none; background:#ECFDF5; border:1px solid #10B981; border-radius:14px; padding:16px;">
           <h4 style="color:#065F46; margin-bottom:6px;">Contrato Assinado Digitalmente</h4>
-          <p style="font-size:12px; color:#047857; margin-bottom:10px;">Trilha de auditoria e carimbo do tempo registrados com sucesso.</p>
+          <p style="font-size:12px; color:#047857; margin-bottom:10px;">Auditoria, IP e carimbo do tempo registrados com sucesso.</p>
           <div style="background:#fff; padding:10px; border-radius:8px; font-size:12px; border:1px dashed #10B981;">
-            <strong>Pix Sinal de Reserva:</strong><br/>
+            <strong>Pix Reserva / Sinal:</strong><br/>
             <code>00020126580014BR.GOV.BCB.PIX0136mossoroimoveis-contrato...</code>
           </div>
         </div>
@@ -760,7 +1046,7 @@
     <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01"/><path d="M12 10h.01"/><path d="M16 10h.01"/></svg>
   </button>
 
-  <div class="chat-widget open" id="chatWidget">
+  <div class="chat-widget" id="chatWidget">
     <div class="chat-header">
       <div style="display:flex; align-items:center; gap:10px;">
         <div class="chat-bot-avatar">
@@ -776,8 +1062,8 @@
     <div class="chat-body" id="chatBody">
       <div style="font-size:13px; color:#334155; font-weight:600;">Encontrei uma ótima opção para você:</div>
       <div class="chat-rec-card">
-        <div style="height:86px; border-radius:10px; background:linear-gradient(135deg,#DBEAFE,#FEF3C7); margin-bottom:8px; display:flex; align-items:center; justify-content:center;">
-          <svg width="56" height="44" viewBox="0 0 100 80" fill="none"><path d="M10 68V34L50 10L90 34V68H10Z" fill="#fff" stroke="#0047AB" stroke-width="4"/><rect x="42" y="44" width="16" height="24" fill="#FFB300"/></svg>
+        <div class="chat-rec-photo">
+          <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=600&q=80" alt="Casa de Alto Padrão" />
         </div>
         <div style="font-size:14px; font-weight:800; color:var(--blue-navy);">Casa de Alto Padrão</div>
         <div style="font-size:12px; color:var(--muted);">Nova Betânia - Mossoró/RN</div>
@@ -791,7 +1077,7 @@
 
     <div class="chat-footer">
       <input type="text" id="chatInput" placeholder="Digite sua pergunta..." onkeypress="if(event.key==='Enter') sendChat()" />
-      <button class="icon-btn-mic" style="width:32px;height:32px;" title="Áudio" onclick="sendChat('Simular financiamento de R$ 850 mil')">
+      <button class="icon-btn-mic" style="width:32px;height:32px;" title="Simulação" onclick="sendChat('Quero alugar quitinete mobiliada')">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
       </button>
       <button class="btn-send-circle" onclick="sendChat()">
@@ -801,49 +1087,67 @@
   </div>
 
   <footer>
-    <strong>Imobiliária Mossoró Imóveis</strong> • Plataforma Exclusiva com Busca por Voz, Chatbot IA, Lista de Transmissão e Contrato Digital
+    <strong>Imobiliária Mossoró Imóveis</strong> • Plataforma Exclusiva • Venda, Aluguel, Busca Inteligente, Lista de Transmissão e Contrato Digital
   </footer>
 
   <script>
     const properties = [
-      { id: 1, title: "Casa de Alto Padrão", neighborhood: "Nova Betânia - Mossoró/RN", price: "R$ 850.000,00", beds: 3, baths: 3, cars: 2, bg: "linear-gradient(135deg,#93C5FD,#FDE68A)" },
-      { id: 2, title: "Casa Moderna", neighborhood: "Alto de São Manoel - Mossoró/RN", price: "R$ 620.000,00", beds: 3, baths: 2, cars: 2, bg: "linear-gradient(135deg,#BAE6FD,#E0F2FE)" },
-      { id: 3, title: "Apartamento Completo", neighborhood: "Centro - Mossoró/RN", price: "R$ 420.000,00", beds: 3, baths: 2, cars: 2, bg: "linear-gradient(135deg,#CBD5E1,#FEF3C7)" }
+      { id: 1, purpose: "Venda", type: "Casa", furnished: "Sem mobília", title: "Casa de Alto Padrão", neighborhood: "Nova Betânia", price: "R$ 850.000,00", beds: 3, baths: 3, cars: 2, img: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=900&q=80" },
+      { id: 2, purpose: "Venda", type: "Casa", furnished: "Mobiliado", title: "Casa Moderna com Piscina", neighborhood: "Alto de São Manoel", price: "R$ 620.000,00", beds: 3, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1635108201018-94bbbfac4a79?auto=format&fit=crop&w=900&q=80" },
+      { id: 3, purpose: "Venda", type: "Apartamento", furnished: "Mobiliado", title: "Apartamento Completo", neighborhood: "Centro", price: "R$ 420.000,00", beds: 3, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1656646424580-25a25819d2ab?auto=format&fit=crop&w=900&q=80" },
+      { id: 4, purpose: "Aluguel", type: "Quitinete", furnished: "Mobiliado", title: "Quitinete Mobiliada Próxima à UERN", neighborhood: "Costa e Silva", price: "R$ 1.150,00 /mês", beds: 1, baths: 1, cars: 1, img: "https://images.unsplash.com/photo-1776348065117-02285a905b0b?auto=format&fit=crop&w=900&q=80" },
+      { id: 5, purpose: "Aluguel", type: "Apartamento", furnished: "Mobiliado", title: "Apartamento Decorado com Varanda", neighborhood: "Nova Betânia", price: "R$ 2.600,00 /mês", beds: 2, baths: 2, cars: 1, img: "https://images.unsplash.com/photo-1786325492193-bb05874e01b9?auto=format&fit=crop&w=900&q=80" },
+      { id: 6, purpose: "Aluguel", type: "Casa", furnished: "Sem mobília", title: "Casa Ampla em Rua Tranquila", neighborhood: "Abolição", price: "R$ 1.850,00 /mês", beds: 3, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1706855203772-c249b75fe016?auto=format&fit=crop&w=900&q=80" },
+      { id: 7, purpose: "Aluguel", type: "Quitinete", furnished: "Sem mobília", title: "Quitinete Prática e Segura", neighborhood: "Centro", price: "R$ 790,00 /mês", beds: 1, baths: 1, cars: 0, img: "https://images.unsplash.com/photo-1686100510464-6743b7486df0?auto=format&fit=crop&w=900&q=80" },
+      { id: 8, purpose: "Venda", type: "Apartamento", furnished: "Sem mobília", title: "Apartamento Residencial Novo", neighborhood: "Santo Antônio", price: "R$ 310.000,00", beds: 2, baths: 2, cars: 1, img: "https://images.unsplash.com/photo-1774708748724-149edbf7d137?auto=format&fit=crop&w=900&q=80" },
+      { id: 9, purpose: "Aluguel", type: "Apartamento", furnished: "Sem mobília", title: "Apartamento 3 Quartos Nascente", neighborhood: "Alto de São Manoel", price: "R$ 1.650,00 /mês", beds: 3, baths: 2, cars: 1, img: "https://images.unsplash.com/photo-1786281923869-d9a465d4c5f0?auto=format&fit=crop&w=900&q=80" },
+      { id: 10, purpose: "Venda", type: "Casa", furnished: "Sem mobília", title: "Casa Nova Pronta para Financiar", neighborhood: "Planalto 13 de Maio", price: "R$ 295.000,00", beds: 2, baths: 2, cars: 2, img: "https://images.unsplash.com/photo-1633109920432-4be4a0beae4b?auto=format&fit=crop&w=900&q=80" },
+      { id: 11, purpose: "Aluguel", type: "Casa", furnished: "Mobiliado", title: "Casa Mobiliada em Condomínio", neighborhood: "Nova Betânia", price: "R$ 4.200,00 /mês", beds: 3, baths: 3, cars: 2, img: "https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?auto=format&fit=crop&w=900&q=80" },
+      { id: 12, purpose: "Venda", type: "Quitinete", furnished: "Mobiliado", title: "Studio Investidor Alto Retorno", neighborhood: "Centro", price: "R$ 195.000,00", beds: 1, baths: 1, cars: 1, img: "https://images.unsplash.com/photo-1741559935512-3b018321e35f?auto=format&fit=crop&w=900&q=80" }
     ];
 
+    let currentPurpose = "Todos";
+    let isAdminUnlocked = false;
     let selectedProperty = properties[0];
 
     function renderProperties(list) {
-      document.getElementById("propertyGrid").innerHTML = list.map(p => `
+      const grid = document.getElementById("propertyGrid");
+      document.getElementById("resultCounter").innerText = `${list.length} imóvel(is) encontrado(s)`;
+      if (!list.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;background:#fff;border:1px dashed #CBD5E1;border-radius:16px;padding:36px;text-align:center;"><strong>Nenhum imóvel encontrado com essa combinação.</strong><br/><button class="btn-solid-primary" style="margin-top:12px;" onclick="resetFilters()">Mostrar Todos os Imóveis</button></div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => `
         <div class="card">
-          <div class="card-thumb" style="background:${p.bg};">
+          <div class="card-thumb">
             <div class="card-badges">
               <div class="badge-group">
                 <span class="pill-badge pill-blue">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
                   Contrato Digital
                 </span>
                 <span class="pill-badge pill-gold">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
                   Assinatura Online
                 </span>
               </div>
               <button class="btn-fav" onclick="this.classList.toggle('liked')" aria-label="Favoritar">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2.2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2.2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
               </button>
             </div>
-            <svg width="130" height="100" viewBox="0 0 160 110" fill="none" style="margin-bottom:14px;">
-              <rect x="20" y="38" width="120" height="62" rx="4" fill="#fff" fill-opacity="0.92"/>
-              <rect x="12" y="32" width="136" height="10" rx="3" fill="#0B2545"/>
-              <rect x="34" y="52" width="40" height="38" rx="3" fill="#FEF08A" stroke="#334155" stroke-width="2"/>
-              <rect x="86" y="52" width="40" height="38" rx="3" fill="#BAE6FD" stroke="#334155" stroke-width="2"/>
-            </svg>
+            <img src="${p.img}" alt="${p.title}" loading="lazy" />
           </div>
           <div class="card-body">
+            <div class="card-subtags">
+              <span class="subtag ${p.purpose === 'Venda' ? 'subtag-venda' : 'subtag-aluguel'}">${p.purpose === 'Venda' ? 'Venda' : 'Aluguel'}</span>
+              <span class="subtag ${p.furnished === 'Mobiliado' ? 'subtag-mob' : 'subtag-sem'}">${p.furnished}</span>
+              <span class="subtag subtag-sem">${p.type}</span>
+            </div>
             <div class="card-title">${p.title}</div>
             <div class="card-loc">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2.2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              ${p.neighborhood}
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="2.2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              ${p.neighborhood} - Mossoró/RN
             </div>
             <div class="card-price">${p.price}</div>
             <div class="card-specs">
@@ -859,32 +1163,82 @@
       `).join("");
     }
 
-    function filterBySearch() {
+    function setPurpose(purpose) {
+      currentPurpose = purpose;
+      document.getElementById("pTodos").classList.toggle("active", purpose === "Todos");
+      document.getElementById("pVenda").classList.toggle("active", purpose === "Venda");
+      document.getElementById("pAluguel").classList.toggle("active", purpose === "Aluguel");
+      applyFilters();
+    }
+
+    function applyFilters() {
       const q = document.getElementById("aiSearchInput").value.toLowerCase().trim();
-      if (!q) return resetFilter();
-      const filtered = properties.filter(p =>
-        p.title.toLowerCase().includes(q) || p.neighborhood.toLowerCase().includes(q)
-      );
-      document.getElementById("filterStatus").innerText = `Resultados para "${q}" (${filtered.length} encontrados)`;
-      renderProperties(filtered.length ? filtered : properties);
+      const type = document.getElementById("filterType").value;
+      const furnished = document.getElementById("filterFurnished").value;
+      const neigh = document.getElementById("filterNeighborhood").value;
+
+      const filtered = properties.filter(p => {
+        if (currentPurpose !== "Todos" && p.purpose !== currentPurpose) return false;
+        if (type !== "Todos" && p.type !== type) return false;
+        if (furnished !== "Todos" && p.furnished !== furnished) return false;
+        if (neigh !== "Todos" && p.neighborhood !== neigh) return false;
+        if (q) {
+          const text = `${p.title} ${p.purpose} ${p.type} ${p.furnished} ${p.neighborhood} ${p.price}`.toLowerCase();
+          const terms = q.split(/\s+/).filter(Boolean);
+          return terms.every(t => text.includes(t) || (t === "aluguel" && p.purpose === "Aluguel") || (t === "alugar" && p.purpose === "Aluguel") || (t === "mobiliada" && p.furnished === "Mobiliado"));
+        }
+        return true;
+      });
+      renderProperties(filtered);
     }
 
     function simulateVoiceSearch() {
-      document.getElementById("aiSearchInput").value = "Nova Betânia";
-      filterBySearch();
+      document.getElementById("aiSearchInput").value = "quitinete mobiliada";
+      applyFilters();
     }
 
-    function resetFilter() {
+    function resetFilters() {
       document.getElementById("aiSearchInput").value = "";
-      document.getElementById("filterStatus").innerText = "Imóveis exclusivos com Contrato Digital e Assinatura Online";
-      renderProperties(properties);
+      document.getElementById("filterType").value = "Todos";
+      document.getElementById("filterFurnished").value = "Todos";
+      document.getElementById("filterNeighborhood").value = "Todos";
+      setPurpose("Todos");
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById("mobileMenu").classList.remove("open");
     }
 
     function switchView(view) {
       document.getElementById("siteView").style.display = view === "admin" ? "none" : "block";
       document.getElementById("adminView").classList.toggle("active", view === "admin");
-      document.getElementById("tabSite").classList.toggle("active", view === "site");
-      document.getElementById("tabAdmin").classList.toggle("active", view === "admin");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function requestAdminAccess() {
+      if (isAdminUnlocked) {
+        switchView("admin");
+      } else {
+        document.getElementById("adminAuthError").style.display = "none";
+        document.getElementById("adminAuthModal").classList.add("open");
+      }
+    }
+
+    function verifyAdminPassword() {
+      const pass = document.getElementById("adminPassInput").value.trim();
+      if (pass === "mossoro2026") {
+        isAdminUnlocked = true;
+        closeModal("adminAuthModal");
+        switchView("admin");
+      } else {
+        document.getElementById("adminAuthError").style.display = "block";
+      }
+    }
+
+    function logoutAdmin() {
+      isAdminUnlocked = false;
+      document.getElementById("adminPassInput").value = "";
+      switchView("site");
     }
 
     function openLoginModal() { document.getElementById("loginModal").classList.add("open"); }
@@ -902,7 +1256,8 @@
 
     function openContractModal(id) {
       selectedProperty = properties.find(p => p.id === id) || properties[0];
-      document.getElementById("contractPropTitle").innerText = `${selectedProperty.title} — ${selectedProperty.neighborhood} (${selectedProperty.price})`;
+      document.getElementById("contractPropTitle").innerText = `${selectedProperty.title} (${selectedProperty.purpose}) — ${selectedProperty.neighborhood} (${selectedProperty.price})`;
+      document.getElementById("propOffer").value = selectedProperty.purpose === "Aluguel" ? `${selectedProperty.price} (Contrato 30 meses • Caução digital)` : `${selectedProperty.price} (Entrada + Financiamento)`;
       document.getElementById("signPending").style.display = "block";
       document.getElementById("signDone").style.display = "none";
       goStep(1);
@@ -918,12 +1273,13 @@
         if (i === step) st.classList.add("active");
       }
       if (step === 3) {
+        const isRent = selectedProperty.purpose === "Aluguel";
         document.getElementById("contractPreviewText").innerHTML = `
-          <strong>INSTRUMENTO PARTICULAR DE COMPRA E VENDA</strong><br/><br/>
+          <strong>${isRent ? 'CONTRATO PARTICULAR DE LOCAÇÃO RESIDENCIAL' : 'INSTRUMENTO PARTICULAR DE COMPRA E VENDA'}</strong><br/><br/>
           <strong>INTERMEDIADORA:</strong> IMOBILIÁRIA MOSSORÓ IMÓVEIS LTDA.<br/>
-          <strong>COMPRADOR:</strong> ${document.getElementById("propBuyer").value}.<br/>
-          <strong>IMÓVEL:</strong> ${selectedProperty.title}, ${selectedProperty.neighborhood}.<br/>
-          <strong>PROPOSTA:</strong> ${document.getElementById("propOffer").value}.<br/><br/>
+          <strong>${isRent ? 'LOCATÁRIO(A)' : 'COMPRADOR(A)'}:</strong> ${document.getElementById("propBuyer").value}.<br/>
+          <strong>IMÓVEL:</strong> ${selectedProperty.title} (${selectedProperty.furnished}), ${selectedProperty.neighborhood}, Mossoró/RN.<br/>
+          <strong>CONDIÇÕES:</strong> ${document.getElementById("propOffer").value}.<br/><br/>
           Validade jurídica por assinatura eletrônica avançada (Lei 14.063/2020).
         `;
       }
@@ -937,11 +1293,28 @@
 
     function publishPropertyDemo() {
       const title = document.getElementById("newTitle").value;
+      const purpose = document.getElementById("newPurpose").value;
+      const type = document.getElementById("newType").value;
+      const furnished = document.getElementById("newFurnished").value;
       const neigh = document.getElementById("newNeighborhood").value;
       const price = document.getElementById("newPrice").value;
-      properties.unshift({ id: Date.now(), title, neighborhood: neigh + " - Mossoró/RN", price, beds: 3, baths: 3, cars: 2, bg: "linear-gradient(135deg,#FDE68A,#93C5FD)" });
+
+      properties.unshift({
+        id: Date.now(),
+        purpose,
+        type,
+        furnished,
+        title,
+        neighborhood: neigh,
+        price,
+        beds: type === "Quitinete" ? 1 : 3,
+        baths: type === "Quitinete" ? 1 : 2,
+        cars: type === "Quitinete" ? 1 : 2,
+        img: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=900&q=80"
+      });
       renderProperties(properties);
-      document.getElementById("broadcastPreview").innerText = `Novidade na Imobiliária Mossoró Imóveis: ${title} em ${neigh} por ${price}. Acesse para agendar visita ou enviar proposta digital.`;
+      document.getElementById("broadcastPreview").innerText = `Novidade na Imobiliária Mossoró Imóveis: ${title} (${purpose} • ${furnished}) em ${neigh} por ${price}. Clique para agendar visita ou fechar contrato digital.`;
+      alert("Imóvel publicado no site! Agora você pode disparar a Lista de Transmissão ao lado.");
     }
 
     function runBroadcast() {
@@ -960,7 +1333,7 @@
         if (p >= 100) {
           clearInterval(t);
           document.getElementById("broadcastLabel").innerText = "Transmissão concluída";
-          metrics.innerText = `Disparado para ${total} clientes via WhatsApp Oficial e E-mail.`;
+          metrics.innerText = `Enviado para ${total} clientes via WhatsApp Oficial e E-mail.`;
         }
       }, 280);
     }
@@ -979,16 +1352,23 @@
       const body = document.getElementById("chatBody");
       body.innerHTML += `<div class="msg user">${text}</div>`;
       setTimeout(() => {
-        let reply = "Perfeito! Posso enviar os detalhes do imóvel ou abrir a proposta digital para você.";
-        if (text.toLowerCase().includes("visita")) reply = "Visita pré-agendada para amanhã às 10h00. O corretor recebeu os dados desta conversa.";
-        if (text.toLowerCase().includes("simular")) reply = "Simulação estimada: entrada de 20% (R$ 170.000) e parcelas a partir de R$ 6.380/mês pelo banco.";
+        let reply = "Encontrei várias opções compatíveis em Mossoró! Posso filtrar por compra, aluguel, quitinete ou casa mobiliada.";
+        const low = text.toLowerCase();
+        if (low.includes("visita")) reply = "Visita pré-agendada para amanhã às 10h00. O corretor responsável já recebeu o resumo.";
+        if (low.includes("quitinete")) reply = "Temos quitinete mobiliada no Costa e Silva por R$ 1.150/mês e sem mobília no Centro por R$ 790/mês!";
+        if (low.includes("simular")) reply = "Simulação estimada: entrada de 20% e saldo financiado com uso do FGTS.";
         body.innerHTML += `<div class="msg bot">${reply}</div>`;
         body.scrollTop = body.scrollHeight;
       }, 400);
       body.scrollTop = body.scrollHeight;
     }
 
+    /* No desktop abre igual ao mockup; no celular inicia fechado para não cobrir o conteúdo */
+    if (window.innerWidth > 980) {
+      document.getElementById("chatWidget").classList.add("open");
+    }
+
     renderProperties(properties);
   </script>
 </body>
-</html>
+  </html>
